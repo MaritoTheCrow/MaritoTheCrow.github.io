@@ -3,6 +3,114 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: ggal-2026-12-08-update-pdf
+  ticker: GGAL
+  type: update
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 1673272
+  access: free
+  language: en
+  title:
+    en: 'Grupo Financiero Galicia - Company update: Earnings are back and arrears are turning, but the price already pays for it'
+    es: 'Grupo Financiero Galicia - Actualización: Vuelven las ganancias y baja la mora, pero el precio ya lo paga'
+  summary:
+    en: Upgrade to Hold (High Risk), target cut to ARS 4,320 (8% downside) from ARS 5,046. 9M26 net income of ARS 577bn, ARS 229bn in 3Q26, and non-performing loans down to 9.7%; the cost of equity rose to 17.4% with the EMBI at 951 bp. At 0.72x book the price implies a 17.2% cost of equity, close to ours.
+    es: Suba a Mantener (alto riesgo), con precio objetivo recortado a ARS 4.320 (8% de baja) desde ARS 5.046. Ganancia de ARS 577.000 millones en 9M26 (ARS 229.000 millones en el 3T26) y mora en baja a 9,7%; el costo del capital subió a 17,4% con el EMBI en 951 pb. A 0,72x libros, el precio implica un costo del capital de 17,2%, cercano al nuestro.
+  rating: Hold (High Risk)
+  target_price: 4320.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/GGAL/2026-12-08_GGAL_update_en.pdf
+- id: ggal-2026-12-08-technical-note-pdf
+  ticker: GGAL
+  type: technical_note
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 301365
+  access: free
+  language: en
+  title:
+    en: 'Grupo Financiero Galicia - Technical Note: What ROE is the market pricing in?'
+    es: 'Grupo Financiero Galicia - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: At 0.76x book and a 15.0% real cost of equity the market prices in an 11.9% real ROE, below GGAL's 2020-25 median of 13.6% (ex HSBC gain) and close to the 11.6% we forecast for 2028E; 9M26 ROE was 7.9% annualised.
+    es: A 0,76x el valor libro y con un costo del capital real de 15,0%, el mercado descuenta un ROE real de 11,9%, por debajo de la mediana 2020-25 de GGAL (13,6% sin la ganancia de HSBC) y cerca del 11,6% que proyectamos para 2028E; el ROE de 9M26 fue de 7,9% anualizado.
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/GGAL/2026-12-08_GGAL_technical_note_en.pdf
+- id: alua-2026-12-08-update-pdf
+  ticker: ALUA
+  type: update
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 1529204
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Company update: A record quarter at the top of the aluminium cycle'
+    es: 'Aluar - Actualización: Un trimestre récord en el pico del ciclo del aluminio'
+  summary:
+    en: Sell with an ARS 740 target (10% downside), raised from ARS 650. 1Q27 revenue of USD 532m with a 28% EBITDA margin and net debt down to USD 103m, but LME aluminium fell about 10% to USD 2,800/t and the EMBI rose to 951 bp; the price implies a 12.4% WACC against our 18.7%.
+    es: Venta con precio objetivo de ARS 740 (10% de baja), desde ARS 650. Ventas del 1T27 de USD 532m con margen EBITDA de 28% y deuda neta de USD 103m, pero el aluminio en la LME cayó cerca de 10% a USD 2.800/t y el EMBI subió a 951 pb; el precio implica un WACC de 12,4% frente a nuestro 18,7%.
+  rating: Sell
+  target_price: 740.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-08_ALUA_update_en.pdf
+- id: alua-2026-12-08-technical-note-pdf
+  ticker: ALUA
+  type: technical_note
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 300960
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Technical Note: What ROE is the market pricing in?'
+    es: 'Aluar - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: 'At 0.90x book and a 19.9% real cost of equity the market prices in an 18.2% real ROE, well above Aluar''s 2019-26 median of 11.4%: the price capitalises peak-cycle returns (1Q27: 21% annualised).'
+    es: 'A 0,90x el valor libro y con un costo del capital real de 19,9%, el mercado descuenta un ROE real de 18,2%, muy por encima de la mediana 2019-26 de Aluar (11,4%): el precio capitaliza retornos de pico de ciclo (1T27: 21% anualizado).'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-08_ALUA_technical_note_en.pdf
+- id: agro-2026-12-08-update-pdf
+  ticker: AGRO
+  type: update
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 1479030
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Company update: Credit is still missing; the price already discounts it twice'
+    es: 'Agrometal - Actualización: Sigue faltando crédito; el precio ya lo descuenta dos veces'
+  summary:
+    en: Buy (High Risk) with an ARS 48 target (108% upside), cut from ARS 64. 9M26 sales -11% in USD and break-even net income as machinery credit stays scarce (INDEC seeders -13% in 3Q26), but the shares trade at 0.51x book; the price implies a 26.6% WACC against our 17.3%.
+    es: 'Compra (alto riesgo) con precio objetivo de ARS 48 (108% de potencial), desde ARS 64. Ventas 9M26 -11% en USD y resultado neto en equilibrio por la falta de crédito para maquinaria (INDEC: sembradoras -13% en el 3T26), pero la acción cotiza a 0,51x libros; el precio implica un WACC de 26,6% frente a nuestro 17,3%.'
+  rating: Buy (High Risk)
+  target_price: 48.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-08_AGRO_update_en.pdf
+- id: agro-2026-12-08-technical-note-pdf
+  ticker: AGRO
+  type: technical_note
+  date: '2026-12-08'
+  format: pdf
+  size_bytes: 304752
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Technical Note: What ROE is the market pricing in?'
+    es: 'Agrometal - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: 'At 0.51x book and a 22.2% real cost of equity the market prices in a 12.3% real ROE: above AGRO''s 2019-25 median (8.3%) but in line with the 12-14% we forecast for 2027-28E as credit returns.'
+    es: 'A 0,51x el valor libro y con un costo del capital real de 22,2%, el mercado descuenta un ROE real de 12,3%: por encima de la mediana 2019-25 de AGRO (8,3%) pero en línea con el 12-14% que proyectamos para 2027-28E con la vuelta del crédito.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-08_AGRO_technical_note_en.pdf
 - id: alua-2026-10-23-initiation-pdf
   ticker: ALUA
   type: initiation
