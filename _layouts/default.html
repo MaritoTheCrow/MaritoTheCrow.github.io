@@ -2,13 +2,23 @@
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
   {%- if site.ga4_id and jekyll.environment == 'production' %}
-  <!-- Google tag (gtag.js): Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4_id }}"></script>
+  <!-- Google tag (gtag.js): Google Analytics 4. Opt-out for the site owner: visit any page with ?notrack=1 (sets localStorage mcb_notrack=1, tag not loaded); ?notrack=0 removes it. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', '{{ site.ga4_id }}');
+    (function () {
+      try {
+        var q = new URLSearchParams(location.search).get('notrack');
+        if (q === '1') localStorage.setItem('mcb_notrack', '1');
+        else if (q === '0') localStorage.removeItem('mcb_notrack');
+        if (localStorage.getItem('mcb_notrack') === '1') return;
+      } catch (e) {}
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.ga4_id }}';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', '{{ site.ga4_id }}');
+    })();
   </script>
   {%- endif %}
   <meta charset="UTF-8">
