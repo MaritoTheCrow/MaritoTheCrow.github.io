@@ -31,3 +31,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+
+# Google Analytics 4 measurement ID (public, not a secret). Loaded only in production builds (GitHub Pages).
+ga4_id: G-HRE0WMBSZ3
