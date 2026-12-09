@@ -111,7 +111,7 @@
   <section class="mv-section" aria-labelledby="mv-latest-title">
     <h2 class="mv-h2" id="mv-latest-title">{{ L.hub.latest }}</h2>
     {%- if latest_sorted.size > 0 %}
-    {%- assign rows = latest_sorted | slice: 0, 5 -%}
+    {%- assign rows = latest_sorted | slice: 0, 8 -%}
     {%- assign show_ticker = true -%}
     {% include merval/report-table.html %}
     {%- else %}
