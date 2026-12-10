@@ -192,7 +192,7 @@
 <footer class="site-footer">
   <p>&copy; 2026 MCB Advisor — Posadas, Misiones, Argentina</p>
   <p>"{{ t.footer_quote }}"</p>
-  <p><a href="{{ lp | append: '/disclaimer/' | relative_url }}">{% if page.lang == 'es' %}Aviso legal{% else %}Disclaimer{% endif %}</a></p>
+  <p><a href="{{ lp | append: '/disclaimer/' | relative_url }}">{% if page.lang == 'es' %}Aviso legal{% else %}Disclaimer{% endif %}</a> · <a href="{{ lp | append: '/privacy/' | relative_url }}">{% if page.lang == 'es' %}Política de privacidad{% else %}Privacy Policy{% endif %}</a></p>
 </footer>
 
 <script src="{{ '/assets/js/nav.js' | relative_url }}" defer></script>
