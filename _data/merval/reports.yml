@@ -3,6 +3,42 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: agro-2026-12-10-update-pdf
+  ticker: AGRO
+  type: update
+  date: '2026-12-10'
+  format: pdf
+  size_bytes: 2066822
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Company update: Credit is still missing; the price already discounts it twice'
+    es: 'Agrometal - Actualización: Sigue faltando crédito; el precio ya lo descuenta dos veces'
+  summary:
+    en: Buy (High Risk) with an ARS 49 target (117% upside), against ARS 48 on 8-December and ARS 64 at initiation. Country risk is now the daily EMBI+ average since January 2024 (908 bp); with the 5-year average (stress case) the target would be ARS 44. The shares trade at 0.50x book and the price implies a 27.2% WACC against our 16.9%.
+    es: Compra (alto riesgo) con precio objetivo de ARS 49 (117% de potencial), contra ARS 48 el 8 de diciembre y ARS 64 al inicio de cobertura. El riesgo país pasa a ser el promedio diario del EMBI+ desde enero de 2024 (908 pb); con el promedio de 5 años (escenario de estrés) el objetivo sería ARS 44. La acción cotiza a 0,50x libros y el precio implica un WACC de 27,2% frente a nuestro 16,9%.
+  rating: Buy (High Risk)
+  target_price: 49.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-10_AGRO_update_en.pdf
+- id: agro-2026-12-10-technical-note-pdf
+  ticker: AGRO
+  type: technical_note
+  date: '2026-12-10'
+  format: pdf
+  size_bytes: 307201
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Technical Note: What ROE is the market pricing in?'
+    es: 'Agrometal - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: 'At 0.50x book and a 21.9% real cost of equity the market prices in an 11.9% real ROE: above AGRO''s 2019-25 median (8.3%) but below the 13.5% we forecast for 2028E. The shares are cheap only if returns recover with credit.'
+    es: 'A 0,50x el valor libro y con un costo del capital real de 21,9%, el mercado descuenta un ROE real de 11,9%: por encima de la mediana 2019-25 de AGRO (8,3%) pero por debajo del 13,5% que proyectamos para 2028E. La acción está barata solo si la rentabilidad se recupera con el crédito.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-10_AGRO_technical_note_en.pdf
 - id: ggal-2026-12-08-update-pdf
   ticker: GGAL
   type: update
@@ -75,42 +111,6 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/ALUA/2026-12-08_ALUA_technical_note_en.pdf
-- id: agro-2026-12-08-update-pdf
-  ticker: AGRO
-  type: update
-  date: '2026-12-08'
-  format: pdf
-  size_bytes: 2053782
-  access: free
-  language: en
-  title:
-    en: 'Agrometal - Company update: Credit is still missing; the price already discounts it twice'
-    es: 'Agrometal - Actualización: Sigue faltando crédito; el precio ya lo descuenta dos veces'
-  summary:
-    en: Buy (High Risk) with an ARS 48 target (108% upside), cut from ARS 64. 9M26 sales -11% in USD and break-even net income as machinery credit stays scarce (INDEC seeders -13% in 3Q26), but the shares trade at 0.51x book; the price implies a 26.6% WACC against our 17.3%.
-    es: 'Compra (alto riesgo) con precio objetivo de ARS 48 (108% de potencial), desde ARS 64. Ventas 9M26 -11% en USD y resultado neto en equilibrio por la falta de crédito para maquinaria (INDEC: sembradoras -13% en el 3T26), pero la acción cotiza a 0,51x libros; el precio implica un WACC de 26,6% frente a nuestro 17,3%.'
-  rating: Buy (High Risk)
-  target_price: 48.0
-  currency: ARS
-  batch: 2026-12
-  url: /assets/reports/AGRO/2026-12-08_AGRO_update_en.pdf
-- id: agro-2026-12-08-technical-note-pdf
-  ticker: AGRO
-  type: technical_note
-  date: '2026-12-08'
-  format: pdf
-  size_bytes: 312607
-  access: free
-  language: en
-  title:
-    en: 'Agrometal - Technical Note: What ROE is the market pricing in?'
-    es: 'Agrometal - Nota técnica: ¿Qué ROE descuenta el mercado?'
-  summary:
-    en: 'At 0.51x book and a 22.2% real cost of equity the market prices in a 12.3% real ROE: above AGRO''s 2019-25 median (8.3%) but in line with the 12-14% we forecast for 2027-28E as credit returns.'
-    es: 'A 0,51x el valor libro y con un costo del capital real de 22,2%, el mercado descuenta un ROE real de 12,3%: por encima de la mediana 2019-25 de AGRO (8,3%) pero en línea con el 12-14% que proyectamos para 2027-28E con la vuelta del crédito.'
-  currency: ARS
-  batch: 2026-12
-  url: /assets/reports/AGRO/2026-12-08_AGRO_technical_note_en.pdf
 - id: alua-2026-10-23-initiation-pdf
   ticker: ALUA
   type: initiation
