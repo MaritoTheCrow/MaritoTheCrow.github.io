@@ -19,6 +19,22 @@
     es: 33 indicadores de fondeo, spread, calidad de cartera, eficiencia y capital, uno por página (9M26). Informe en inglés.
   currency: ARS
   url: /assets/reports/GGAL/2026-12-10_GGAL_note_en.pdf
+- id: alua-2026-12-10-note-pdf
+  ticker: ALUA
+  type: note
+  date: '2026-12-10'
+  format: pdf
+  size_bytes: 2519458
+  access: free
+  language: en
+  title:
+    en: 'Aluar: Operational Finance review'
+    es: 'Aluar: revisión de finanzas operativas (en inglés)'
+  summary:
+    en: 32 indicators on working capital, cash cycle, cash conversion and margins, one page each (FY2026 and Q1-27).
+    es: 32 indicadores de capital de trabajo, ciclo de caja, conversión de caja y márgenes, uno por página (FY2026 y Q1-27). Informe en inglés.
+  currency: ARS
+  url: /assets/reports/ALUA/2026-12-10_ALUA_note_en.pdf
 - id: agro-2026-12-10-update-pdf
   ticker: AGRO
   type: update
@@ -55,6 +71,22 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/AGRO/2026-12-10_AGRO_technical_note_en.pdf
+- id: agro-2026-12-10-note-pdf
+  ticker: AGRO
+  type: note
+  date: '2026-12-10'
+  format: pdf
+  size_bytes: 2450847
+  access: free
+  language: en
+  title:
+    en: 'Agrometal: Operational Finance review'
+    es: 'Agrometal: revisión de finanzas operativas (en inglés)'
+  summary:
+    en: 32 indicators on working capital, cash cycle, cash conversion and margins, one page each (9M26).
+    es: 32 indicadores de capital de trabajo, ciclo de caja, conversión de caja y márgenes, uno por página (9M26). Informe en inglés.
+  currency: ARS
+  url: /assets/reports/AGRO/2026-12-10_AGRO_note_en.pdf
 - id: ggal-2026-12-08-update-pdf
   ticker: GGAL
   type: update
