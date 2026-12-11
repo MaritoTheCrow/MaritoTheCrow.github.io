@@ -3,6 +3,22 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: ggal-2026-12-10-note-pdf
+  ticker: GGAL
+  type: note
+  date: '2026-12-10'
+  format: pdf
+  size_bytes: 2649627
+  access: free
+  language: en
+  title:
+    en: 'Grupo Financiero Galicia: Operational Finance review'
+    es: 'Grupo Financiero Galicia: revisión de finanzas operativas (en inglés)'
+  summary:
+    en: 33 indicators on funding, spread, asset quality, efficiency and capital, one page each (9M26).
+    es: 33 indicadores de fondeo, spread, calidad de cartera, eficiencia y capital, uno por página (9M26). Informe en inglés.
+  currency: ARS
+  url: /assets/reports/GGAL/2026-12-10_GGAL_note_en.pdf
 - id: agro-2026-12-10-update-pdf
   ticker: AGRO
   type: update
