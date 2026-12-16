@@ -30,15 +30,23 @@
     - title: Business Cases
       path: /corporate
 
-- title: Operative Finance
-  path: /operative
+- title: Operational Finance
+  path: /operational
   dropdown:
     - title: Cash Flow Management
-      path: /operative#cashflow
+      path: /operational#cashflow
     - title: Working Capital
-      path: /operative#working-capital
+      path: /operational#working-capital
     - title: KPI Dashboards
-      path: /operative#kpi
+      path: /operational#kpi
+
+- title: Industry Research
+  path: /industry-research/
+  dropdown:
+    - title: Yerba Mate (Misiones)
+      path: /industry-research/yerba-mate/
+    - title: Forestry & Wood (coming soon)
+      path: /industry-research/
 
 - title: About Us
   path: /about

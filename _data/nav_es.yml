@@ -31,14 +31,22 @@
       path: /es/corporate
 
 - title: Finanzas Operativas
-  path: /es/operative
+  path: /es/operational
   dropdown:
     - title: Gestión de Flujo de Caja
-      path: /es/operative#cashflow
+      path: /es/operational#cashflow
     - title: Capital de Trabajo
-      path: /es/operative#working-capital
+      path: /es/operational#working-capital
     - title: Dashboards de KPIs
-      path: /es/operative#kpi
+      path: /es/operational#kpi
+
+- title: Análisis Sectorial
+  path: /es/industry-research/
+  dropdown:
+    - title: Yerba Mate (Misiones)
+      path: /es/industry-research/yerba-mate/
+    - title: Forestoindustria (próximamente)
+      path: /es/industry-research/
 
 - title: Sobre Nosotros
   path: /es/about

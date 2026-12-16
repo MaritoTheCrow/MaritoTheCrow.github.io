@@ -1,10 +1,10 @@
 ---
 layout: default
-title: MCB Advisor | Operative Finance
-description: "Operative finance advisory: operating cash flow, short-term projections, financial KPIs and working capital management."
+title: MCB Advisor | Operational Finance
+description: "Operational finance advisory: operating cash flow, short-term projections, financial KPIs and working capital management."
 ---
 
-# Operative Finance
+# Operational Finance
 
 Data-driven cash flow management.
 

@@ -8,7 +8,7 @@
   description: "Análisis financiero y operativo previo a transacciones para identificar riesgos, pasivos y generadores de valor."
 - title: Finanzas Operativas
   image: "/Operational Finance.jpg"
-  path: /es/operative
+  path: /es/operational
   description: "Flujo de caja, capital de trabajo y dashboards de KPIs alineados con la estrategia del día a día."
 - title: Proyectos de Inversión
   image: "/4.jpg"
