@@ -15,31 +15,27 @@ h2 {
 ## 1 - Fusiones y Adquisiciones
 
 * Valuación de Empresas
-  * 📥 PDF próximamente
 
 * Estructuras de Pago
-  * 📥 PDF próximamente
 
 ---
 
 ## 2 - Due Diligence {#due-diligence}
 
 * Checklist de Due Diligence
-  * 📥 PDF próximamente
 
 * Due Diligence Financiero
-  * 📥 PDF próximamente
 
 ---
 
 ## 3 - Estructuración de Deals {#deal-structuring}
 
 * Optimización Fiscal en M&A
-  * 📥 PDF próximamente
 
 * Estructuración Legal
-  * 📥 PDF próximamente
 
 ---
+
+<p class="page-cta"><a class="btn btn--primary" href="/es/about#contact">Contactanos</a></p>
 
 [← Volver al Inicio](/es/)

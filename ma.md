@@ -14,31 +14,27 @@ h2 {
 ## 1 - Mergers & Acquisitions
 
 * Company Valuation
-  * 📥 PDF coming soon
 
 * Payment Structures
-  * 📥 PDF coming soon
 
 ---
 
 ## 2 - Due Diligence {#due-diligence}
 
 * Due Diligence Checklist
-  * 📥 PDF coming soon
 
 * Financial Due Diligence
-  * 📥 PDF coming soon
 
 ---
 
 ## 3 - Deal Structuring {#deal-structuring}
 
 * Tax Optimization in M&A
-  * 📥 PDF coming soon
 
 * Legal Structuring
-  * 📥 PDF coming soon
 
 ---
+
+<p class="page-cta"><a class="btn btn--primary" href="/about#contact">Contact us</a></p>
 
 [← Back to Home](/)

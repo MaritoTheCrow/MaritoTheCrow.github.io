@@ -7,7 +7,7 @@ description: "Advising in Corporate Finance issues to your company. Valuations, 
 subtitle: "Advising in Corporate Finance issues to your company. Valuations, Investment Projects and Financial analysis. Restructuring and Due Diligence"
 url: "https://mcbadvisor.com"
 # Profile block headshot only (suit portrait). Not Logo.png. Change path if you upload e.g. /portrait.jpg
-profile_image: "/Gemini_Generated 1.png"
+profile_image: "/assets/profile.jpg"
 contact_form_email: "mcbadvisor@gmail.com"
 
 # One page per ticker, generated from _data/merval/tickers.yml by tools/sync_ticker_pages.py

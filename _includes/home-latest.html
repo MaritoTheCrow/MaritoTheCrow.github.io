@@ -1,0 +1,29 @@
+{%- include merval/setup.html -%}
+{%- assign latest = pub_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign seen = '' -%}
+{%- assign shown = 0 -%}
+<section class="home-section home-section--latest" id="latest-reports" aria-labelledby="latest-heading">
+  <div class="home-section__shell">
+    <h2 class="home-block__title" id="latest-heading">{{ L.hub.latest }}</h2>
+    <div class="latest-grid">
+      {%- for r in latest %}
+      {%- assign skip = false -%}
+      {%- if seen contains r.ticker or shown == 3 -%}{%- assign skip = true -%}{%- endif -%}
+      {%- if skip == false %}
+      {%- assign seen = seen | append: r.ticker | append: ' ' -%}
+      {%- assign shown = shown | plus: 1 -%}
+      {%- assign rtitle = r.title[lang] | default: r.title.en -%}
+      {%- assign rsum = r.summary[lang] | default: r.summary.en -%}
+      {%- assign date_in = r.date -%}{%- include merval/date.html %}
+      <article class="mv-card">
+        <p class="latest-card__meta"><span class="latest-card__ticker">{{ r.ticker }}</span> · <time datetime="{{ r.date }}">{{ date_out }}</time></p>
+        <h3 class="latest-card__title"><a href="{{ lp | append: '/valuations/merval/' | append: r.ticker | downcase | append: '/' | relative_url }}">{{ rtitle }}</a></h3>
+        <p class="latest-card__sum">{{ rsum }}</p>
+        <p class="latest-card__cta"><a class="btn btn--sm btn--primary" href="{{ r.url | relative_url }}" download>{{ L.access.download }} {{ r.format | upcase }}<span class="visually-hidden"> — {{ rtitle }}</span></a></p>
+      </article>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/documents' | relative_url }}">{{ t.latest_all }}</a></p>
+  </div>
+</section>

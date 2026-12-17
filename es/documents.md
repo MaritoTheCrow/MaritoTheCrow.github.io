@@ -3,22 +3,12 @@ layout: default
 title: MCB Advisor | Documentos e Informes
 description: "Informes, modelos de valuación y descargas de MCB Advisor sobre mercado de capitales y finanzas corporativas."
 lang: es
+scripts: [reports]
 ---
 
-# Archivo de consultoría
-*Informes técnicos y modelos de valuación. Las descargas en PDF se publicarán aquí a medida que estén disponibles.*
+# Informes
+PDF de descarga gratuita, del más nuevo al más viejo. Los modelos en Excel y los archivos de datos están en Análisis Merval, a pedido o para suscriptores.
 
----
+{% include documents-list.html %}
 
-### Mercado de capitales (Merval)
-* **Análisis de Agrometal 2025**: PDF próximamente
-* **Valuación de Aluar**: PDF próximamente
-
----
-
-### Finanzas corporativas
-* **Estructura de capital**: PDF próximamente
-* **Plantilla de flujo de caja (demo)**: PDF próximamente
-
----
 [← Volver al Inicio](/es/)

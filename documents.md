@@ -2,22 +2,12 @@
 layout: default
 title: MCB Advisor | Documents & Reports
 description: "Reports, valuation models and downloads from MCB Advisor on capital markets and corporate finance."
+scripts: [reports]
 ---
 
-# Consulting archive
-*Technical reports and valuation models. PDF downloads will be published here as they become available.*
+# Reports
+Free PDF downloads, newest first. Excel models and data files are in Merval Analysis, on request or for subscribers.
 
----
+{% include documents-list.html %}
 
-### Capital markets (Merval)
-* **Agrometal analysis 2025**: PDF coming soon
-* **Aluar valuation**: PDF coming soon
-
----
-
-### Corporate finance
-* **Capital structure**: PDF coming soon
-* **Cash flow template (demo)**: PDF coming soon
-
----
 [← Back to Home](/)

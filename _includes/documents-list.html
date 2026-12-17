@@ -1,0 +1,6 @@
+{%- include merval/setup.html -%}
+{%- include merval/icons.html -%}
+{%- assign rows = pub_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign show_ticker = true -%}
+{% include merval/report-table.html %}
+<p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/valuations/merval/' | relative_url }}">{{ L.hub.heading }}</a></p>

@@ -7,6 +7,8 @@
 {% endif %}
 {% assign profile_url = site.profile_image | relative_url | replace: ' ', '%20' %}
 
+{% include home-latest.html %}
+
 <section class="home-section home-section--services" id="services" aria-labelledby="services-heading">
   <div class="home-section__shell">
     <h2 class="home-services__heading" id="services-heading">{{ t.services_heading }}</h2>
@@ -69,7 +71,7 @@
     <div class="pc-grid__contact-col" id="get-in-touch">
       <h2 class="pc-grid__contact-title">{{ t.contact_title }}</h2>
       <p class="pc-grid__contact-desc">{{ t.contact_desc }} <a href="{% if page.lang == 'es' %}{{ '/es/about' | relative_url }}{% else %}{{ '/about' | relative_url }}{% endif %}#contact">{{ t.contact_desc_link }}</a>.</p>
-      <form class="contact-form" action="https://formsubmit.co/{{ site.contact_form_email }}" method="POST" novalidate>
+      <form class="contact-form" action="https://formsubmit.co/{{ site.contact_form_email }}" method="POST">
         <input type="hidden" name="_subject" value="MCB Advisor — Website inquiry">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="contact-form__label" for="contact-name">{{ t.contact_label_name }}</label>
