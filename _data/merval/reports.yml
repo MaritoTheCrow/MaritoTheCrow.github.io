@@ -3,6 +3,114 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: ggal-2026-12-18-update-pdf
+  ticker: GGAL
+  type: update
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 2216637
+  access: free
+  language: en
+  title:
+    en: 'Grupo Financiero Galicia - Company update: Earnings are back and arrears are turning, but the price already pays for it'
+    es: 'Grupo Financiero Galicia - Actualización: Las ganancias volvieron y la mora mejora, pero el precio ya lo paga'
+  summary:
+    en: Downgrade to Sell (High Risk), target ARS 4.478 (ARS 4.320 on 8 December), 14% below the price after an 11% rally. The cost of equity is 16,9%; the price implies a sustainable ROE of 13,8%. In English.
+    es: Baja a Venta (alto riesgo), precio objetivo ARS 4.478 (ARS 4.320 el 8 de diciembre), 14% por debajo del precio tras una suba de 11%. El costo del capital es 16,9%; el precio implica un ROE sostenible de 13,8%. Informe en inglés.
+  rating: Sell (High Risk)
+  target_price: 4478.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/GGAL/2026-12-18_GGAL_update_en.pdf
+- id: ggal-2026-12-18-technical-note-pdf
+  ticker: GGAL
+  type: technical_note
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 301934
+  access: free
+  language: en
+  title:
+    en: 'Grupo Financiero Galicia - Technical Note: What ROE is the market pricing in?'
+    es: 'Grupo Financiero Galicia - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: At 0,85x book the market prices in a 12,6% real ROE, below the 13,6% median of 2020-25 and close to the 11,6% we forecast for 2028E.
+    es: A 0,85x el valor libro el mercado descuenta un ROE real de 12,6%, debajo de la mediana de 13,6% de 2020-25 y cerca del 11,6% que proyectamos para 2028E.
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/GGAL/2026-12-18_GGAL_technical_note_en.pdf
+- id: alua-2026-12-18-update-pdf
+  ticker: ALUA
+  type: update
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 2220872
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Company update: A record quarter at the top of the aluminium cycle'
+    es: 'Aluar - Actualización: Un trimestre récord en la cima del ciclo del aluminio'
+  summary:
+    en: Sell maintained, target ARS 745 (ARS 740 on 8 December), 22% below the price after a 16% rally. Market inputs updated to 16 December; the price implies an 11,0% WACC against our 18,6%. In English.
+    es: Venta mantenida, precio objetivo ARS 745 (ARS 740 el 8 de diciembre), 22% por debajo del precio tras una suba de 16%. Datos de mercado al 16 de diciembre; el precio implica un WACC de 11,0% frente a nuestro 18,6%. Informe en inglés.
+  rating: Sell
+  target_price: 745.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-18_ALUA_update_en.pdf
+- id: alua-2026-12-18-technical-note-pdf
+  ticker: ALUA
+  type: technical_note
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 311743
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Technical Note: What ROE is the market pricing in?'
+    es: 'Aluar - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: 'At 1,05x book the market prices in a 20,1% real ROE, well above Aluar''s 11,4% median of 2019-2026: only 2022-2023 and the 1Q27 quarter clear that bar.'
+    es: 'A 1,05x el valor libro el mercado descuenta un ROE real de 20,1%, muy por encima de la mediana de 11,4% de Aluar en 2019-2026: solo 2022-2023 y el 1T27 superan ese nivel.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-18_ALUA_technical_note_en.pdf
+- id: agro-2026-12-18-update-pdf
+  ticker: AGRO
+  type: update
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 2052345
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Company update: Credit is still missing; the price already discounts it twice'
+    es: 'Agrometal - Actualización: Sigue faltando crédito; el precio ya lo descuenta dos veces'
+  summary:
+    en: 'Buy (High Risk), target ARS 48 (104% upside; ARS 49 on 10 December). Market inputs updated to 16 December: the shares trade at 0,52x book and the price implies a 26,3% WACC against our 17,0%. In English.'
+    es: 'Compra (alto riesgo), precio objetivo ARS 48 (104% de potencial; ARS 49 el 10 de diciembre). Datos de mercado al 16 de diciembre: la acción cotiza a 0,52x libros y el precio implica un WACC de 26,3% frente a nuestro 17,0%. Informe en inglés.'
+  rating: Buy (High Risk)
+  target_price: 48.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-18_AGRO_update_en.pdf
+- id: agro-2026-12-18-technical-note-pdf
+  ticker: AGRO
+  type: technical_note
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 308297
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Technical Note: What ROE is the market pricing in?'
+    es: 'Agrometal - Nota técnica: ¿Qué ROE descuenta el mercado?'
+  summary:
+    en: 'At 0,52x book and a 21,6% real cost of equity the market prices in a 12,2% real ROE: above AGRO''s 2019-25 median (8,3%) but below the 13,5% we forecast for 2028E as credit returns.'
+    es: 'A 0,52x el valor libro y con un costo del capital real de 21,6%, el mercado descuenta un ROE real de 12,2%: por encima de la mediana 2019-25 de AGRO (8,3%) pero debajo del 13,5% que proyectamos para 2028E con la vuelta del crédito.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-18_AGRO_technical_note_en.pdf
 - id: ggal-2026-12-12-technical-note-pdf
   ticker: GGAL
   type: technical_note
