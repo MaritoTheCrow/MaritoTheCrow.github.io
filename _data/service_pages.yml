@@ -1,0 +1,107 @@
+# Text of the Corporate Finance, Operational Finance and Valuations pages (EN / ES).
+# id: anchor used by the menu. Edit the text here; the layout is in _includes/service-page.html.
+corporate:
+  en:
+    heading: "Corporate Finance"
+    lead: "We help local companies decide how to finance the business, where to invest and what return to ask for, with numbers that can be checked."
+    items_title: "What we work on"
+    items:
+      - { id: investment-projects, title: "Investment projects", text: "Is the project worth doing? We build the cash flows and test the NPV, the IRR and the payback period under different assumptions." }
+      - { id: capital-allocation, title: "Capital allocation", text: "When there is more than one use for the money, we compare expansion, debt repayment and dividends by return and risk." }
+      - { id: business-cases, title: "Business cases", text: "A clear document for partners, the board or the bank: the decision, the numbers behind it and what could go wrong." }
+      - { id: debt, title: "Debt and financing structure", text: "Term, currency, rate and guarantees of the current debt, and the mix of debt and equity the cash flow can support." }
+      - { id: wacc, title: "Cost of capital (WACC)", text: "The minimum return a project or a company should earn, with country risk and company risk stated separately." }
+      - { id: planning, title: "Financial planning", text: "Budget and projections for the income statement, the balance sheet and cash flow, linked to each other." }
+    cta_title: "Have a decision to make?"
+    cta_text: "Tell us what you are evaluating and we will reply with the information we would need."
+    cta_btn: "Contact us"
+  es:
+    heading: "Finanzas Corporativas"
+    lead: "Ayudamos a empresas locales a decidir cómo financiar el negocio, dónde invertir y qué rendimiento pedir, con números que se pueden verificar."
+    items_title: "En qué trabajamos"
+    items:
+      - { id: investment-projects, title: "Proyectos de inversión", text: "¿Conviene hacer el proyecto? Armamos los flujos de fondos y probamos el VAN, la TIR y el plazo de recupero con distintos supuestos." }
+      - { id: capital-allocation, title: "Asignación de capital", text: "Cuando hay más de un destino para el dinero, comparamos ampliar, cancelar deuda o repartir dividendos según rendimiento y riesgo." }
+      - { id: business-cases, title: "Casos de negocio", text: "Un documento claro para los socios, el directorio o el banco: la decisión, los números que la respaldan y qué puede salir mal." }
+      - { id: debt, title: "Deuda y estructura de financiamiento", text: "Plazo, moneda, tasa y garantías de la deuda actual, y la combinación de deuda y capital propio que el flujo de fondos puede sostener." }
+      - { id: wacc, title: "Costo de capital (WACC)", text: "El rendimiento mínimo que debería dar un proyecto o una empresa, separando el riesgo país del riesgo propio de la empresa." }
+      - { id: planning, title: "Planificación financiera", text: "Presupuesto y proyecciones de resultados, balance y flujo de fondos, conectados entre sí." }
+    cta_title: "¿Tenés que tomar una decisión?"
+    cta_text: "Contanos qué estás evaluando y te respondemos con la información que necesitaríamos."
+    cta_btn: "Contactanos"
+
+operational:
+  en:
+    heading: "Operational Finance"
+    lead: "A company can be profitable and still run out of cash. We measure where the money gets stuck in day-to-day operations and what to change."
+    items_title: "What we measure"
+    items:
+      - { id: cashflow, title: "Operating cash flow", text: "How much of the profit becomes cash, and the reasons for the gap." }
+      - { id: working-capital, title: "Working capital", text: "Receivables plus inventories, minus suppliers and customer advances: how much money the operation ties up." }
+      - { id: cash-cycle, title: "Cash cycle", text: "Days to collect, days in inventory and days to pay. Together they show how long each sale has to be financed." }
+      - { id: projections, title: "Short-term projections", text: "Expected receipts and payments, to see a shortfall before it happens." }
+      - { id: margins, title: "Margins and costs", text: "Gross, operating and EBITDA margins as a share of sales, so that periods can be compared despite inflation." }
+      - { id: kpi, title: "KPI dashboards", text: "The indicators that matter for the business on one dashboard, updated with each closing." }
+    example_eyebrow: "See an example"
+    example_title: "Operational Finance reviews"
+    example_text: "We publish this analysis for three listed companies: Agrometal, Aluar and Grupo Financiero Galicia. Each review has more than 30 indicators, one per page, and is free to download."
+    example_btn: "See the reports"
+    example_path: /documents
+    cta_title: "Want to look at your own company?"
+    cta_text: "Write to us and we will tell you which information is needed to start."
+    cta_btn: "Contact us"
+  es:
+    heading: "Finanzas Operativas"
+    lead: "Una empresa puede ganar plata y aun así quedarse sin caja. Medimos dónde se traba el dinero en la operación diaria y qué conviene cambiar."
+    items_title: "Qué medimos"
+    items:
+      - { id: cashflow, title: "Flujo de caja operativo", text: "Cuánto de la ganancia se convierte en caja, y por qué hay diferencia." }
+      - { id: working-capital, title: "Capital de trabajo", text: "Créditos más inventarios, menos proveedores y anticipos de clientes: cuánto dinero inmoviliza la operación." }
+      - { id: cash-cycle, title: "Ciclo de caja", text: "Días de cobro, días de inventario y días de pago. Juntos muestran cuánto tiempo hay que financiar cada venta." }
+      - { id: projections, title: "Proyecciones de corto plazo", text: "Cobros y pagos esperados, para ver un faltante antes de que ocurra." }
+      - { id: margins, title: "Márgenes y costos", text: "Margen bruto, operativo y EBITDA como porcentaje de las ventas, para poder comparar períodos a pesar de la inflación." }
+      - { id: kpi, title: "Dashboards de KPIs", text: "Los indicadores que importan para el negocio en un solo tablero, actualizado con cada cierre." }
+    example_eyebrow: "Mirá un ejemplo"
+    example_title: "Informes de finanzas operativas"
+    example_text: "Publicamos este análisis para tres empresas que cotizan en bolsa: Agrometal, Aluar y Grupo Financiero Galicia. Cada informe tiene más de 30 indicadores, uno por página, y se descarga gratis (en inglés)."
+    example_btn: "Ver los informes"
+    example_path: /es/documents
+    cta_title: "¿Querés mirar tu propia empresa?"
+    cta_text: "Escribinos y te decimos qué información hace falta para empezar."
+    cta_btn: "Contactanos"
+
+valuations:
+  en:
+    heading: "Valuations & Capital Markets"
+    lead: "How much is a company worth, and what has to happen for that value to hold? We answer with more than one method and with the assumptions in plain sight."
+    items_title: "How we value"
+    items:
+      - { id: dcf, title: "Discounted cash flow", text: "We project the cash the business can generate and bring it to today's value with a rate that reflects its risk." }
+      - { id: comparables, title: "Trading comparables", text: "We compare multiples such as EV/EBITDA, P/E and P/B with similar companies, and check the result against the cash flow value." }
+      - { id: scenarios, title: "Scenario analysis", text: "Base, adverse and favorable cases, plus sensitivity to the variables that move the value the most." }
+      - { id: dividends, title: "Dividend models and ROE", text: "For banks and mature companies: the return on equity the market price implies, compared with the one we expect." }
+    example_eyebrow: "Equity research"
+    example_title: "Merval Analysis"
+    example_text: "Independent coverage of Argentine listed companies, built from audited financial statements and valued with DCF, multiples and dividend models. Browse the company directory, reports and models."
+    example_btn: "Explore Merval Analysis"
+    example_path: /valuations/merval/
+    cta_title: "Need a valuation?"
+    cta_text: "For a sale, a new partner, a merger or an internal decision. Tell us the purpose and we will propose the method."
+    cta_btn: "Contact us"
+  es:
+    heading: "Valuaciones y Mercados de Capitales"
+    lead: "¿Cuánto vale una empresa y qué tiene que pasar para que ese valor se sostenga? Respondemos con más de un método y con los supuestos a la vista."
+    items_title: "Cómo valuamos"
+    items:
+      - { id: dcf, title: "Flujo de caja descontado", text: "Proyectamos la caja que puede generar el negocio y la traemos a valor de hoy con una tasa que refleja su riesgo." }
+      - { id: comparables, title: "Comparables de mercado", text: "Comparamos múltiplos como EV/EBITDA, P/E y P/B con empresas similares y contrastamos el resultado con el flujo descontado." }
+      - { id: scenarios, title: "Análisis de escenarios", text: "Caso base, adverso y favorable, más la sensibilidad a las variables que más mueven el valor." }
+      - { id: dividends, title: "Modelos de dividendos y ROE", text: "Para bancos y empresas maduras: el rendimiento sobre el capital que descuenta el precio de mercado, comparado con el que esperamos." }
+    example_eyebrow: "Investigación de acciones"
+    example_title: "Análisis Merval"
+    example_text: "Cobertura independiente de empresas argentinas que cotizan en bolsa, construida sobre estados financieros auditados y valuada con DCF, múltiplos y modelos de dividendos. Explorá el directorio de empresas, los informes y los modelos."
+    example_btn: "Explorar Análisis Merval"
+    example_path: /es/valuations/merval/
+    cta_title: "¿Necesitás una valuación?"
+    cta_text: "Para una venta, un socio nuevo, una fusión o una decisión interna. Contanos el objetivo y te proponemos el método."
+    cta_btn: "Contactanos"

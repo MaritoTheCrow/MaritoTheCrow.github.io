@@ -7,8 +7,6 @@
 {% endif %}
 {% assign profile_url = site.profile_image | relative_url | replace: ' ', '%20' %}
 
-{% include home-latest.html %}
-
 <section class="home-section home-section--services" id="services" aria-labelledby="services-heading">
   <div class="home-section__shell">
     <h2 class="home-services__heading" id="services-heading">{{ t.services_heading }}</h2>
@@ -86,3 +84,5 @@
 
   </div>
 </section>
+
+{% include home-latest.html %}

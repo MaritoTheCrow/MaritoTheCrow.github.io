@@ -24,11 +24,11 @@
   path: /es/corporate
   dropdown:
     - title: Proyectos de Inversión
-      path: /es/corporate
+      path: /es/corporate#investment-projects
     - title: Asignación de Capital
-      path: /es/corporate
+      path: /es/corporate#capital-allocation
     - title: Casos de Negocio
-      path: /es/corporate
+      path: /es/corporate#business-cases
 
 - title: Finanzas Operativas
   path: /es/operational

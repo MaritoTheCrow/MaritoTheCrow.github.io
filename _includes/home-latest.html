@@ -15,7 +15,7 @@
       {%- assign rtitle = r.title[lang] | default: r.title.en -%}
       {%- assign rsum = r.summary[lang] | default: r.summary.en -%}
       {%- assign date_in = r.date -%}{%- include merval/date.html %}
-      <article class="mv-card">
+      <article class="mv-card latest-card">
         <p class="latest-card__meta"><span class="latest-card__ticker">{{ r.ticker }}</span> · <time datetime="{{ r.date }}">{{ date_out }}</time></p>
         <h3 class="latest-card__title"><a href="{{ lp | append: '/valuations/merval/' | append: r.ticker | downcase | append: '/' | relative_url }}">{{ rtitle }}</a></h3>
         <p class="latest-card__sum">{{ rsum }}</p>

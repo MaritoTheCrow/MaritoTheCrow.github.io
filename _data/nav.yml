@@ -24,11 +24,11 @@
   path: /corporate
   dropdown:
     - title: Investment Projects
-      path: /corporate
+      path: /corporate#investment-projects
     - title: Capital Allocation
-      path: /corporate
+      path: /corporate#capital-allocation
     - title: Business Cases
-      path: /corporate
+      path: /corporate#business-cases
 
 - title: Operational Finance
   path: /operational

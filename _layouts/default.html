@@ -135,7 +135,6 @@
   <div class="top-bar-actions">
     <a href="{{ lp | append: '/' | relative_url }}" class="btn-home">{{ t.btn_home }}</a>
     <a href="{{ lp | append: '/subscribe/' | relative_url }}" class="btn-subscribe">{{ t.btn_subscribe }}</a>
-    <a href="{{ lp | append: '/admin' | relative_url }}" class="btn-signin">{{ t.btn_signin }}</a>
     {% if page.lang == 'es' %}
       <a href="{{ en_url | relative_url }}" class="btn-lang-option" hreflang="en" lang="en">EN</a>
       <span class="btn-lang-sep">|</span>
