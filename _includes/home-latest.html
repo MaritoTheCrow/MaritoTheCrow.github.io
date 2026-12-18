@@ -1,17 +1,25 @@
 {%- include merval/setup.html -%}
 {%- assign latest = pub_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
-{%- assign seen = '' -%}
-{%- assign shown = 0 -%}
+{%- comment -%} Pick 4: the newest report of each company first, then the next newest ones. {%- endcomment -%}
+{%- assign seen = '' -%}{%- assign picked = '' -%}{%- assign shown = 0 -%}
+{%- for r in latest -%}
+  {%- unless seen contains r.ticker or shown == 4 -%}
+    {%- assign seen = seen | append: r.ticker | append: ' ' -%}{%- assign picked = picked | append: '|' | append: r.id | append: '|' -%}{%- assign shown = shown | plus: 1 -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- for r in latest -%}
+  {%- assign key = '|' | append: r.id | append: '|' -%}
+  {%- unless picked contains key or shown == 4 -%}
+    {%- assign picked = picked | append: key -%}{%- assign shown = shown | plus: 1 -%}
+  {%- endunless -%}
+{%- endfor -%}
 <section class="home-section home-section--latest" id="latest-reports" aria-labelledby="latest-heading">
   <div class="home-section__shell">
     <h2 class="home-block__title" id="latest-heading">{{ L.hub.latest }}</h2>
     <div class="latest-grid">
       {%- for r in latest %}
-      {%- assign skip = false -%}
-      {%- if seen contains r.ticker or shown == 3 -%}{%- assign skip = true -%}{%- endif -%}
-      {%- if skip == false %}
-      {%- assign seen = seen | append: r.ticker | append: ' ' -%}
-      {%- assign shown = shown | plus: 1 -%}
+      {%- assign key = '|' | append: r.id | append: '|' -%}
+      {%- if picked contains key %}
       {%- assign rtitle = r.title[lang] | default: r.title.en -%}
       {%- assign rsum = r.summary[lang] | default: r.summary.en -%}
       {%- assign date_in = r.date -%}{%- include merval/date.html %}
