@@ -45,8 +45,8 @@
   dropdown:
     - title: Yerba Mate (Misiones)
       path: /industry-research/yerba-mate/
-    - title: Forestry & Wood (coming soon)
-      path: /industry-research/
+    - title: Forestry & Wood (Misiones)
+      path: /industry-research/forestry-wood/
 
 - title: About Us
   path: /about

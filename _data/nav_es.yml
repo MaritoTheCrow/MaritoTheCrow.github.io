@@ -45,8 +45,8 @@
   dropdown:
     - title: Yerba Mate (Misiones)
       path: /es/industry-research/yerba-mate/
-    - title: Forestoindustria (próximamente)
-      path: /es/industry-research/
+    - title: Forestoindustria (Misiones)
+      path: /es/industry-research/forestoindustria/
 
 - title: Sobre Nosotros
   path: /es/about

@@ -12,7 +12,7 @@ Data-driven sector analysis.
 ---
 
 - [Yerba Mate (Misiones)](/industry-research/yerba-mate/)
-- Forestry & Wood (coming soon)
+- [Forestry & Wood (Misiones)](/industry-research/forestry-wood/)
 
 ---
 

@@ -13,7 +13,7 @@ Análisis sectorial basado en datos.
 ---
 
 - [Yerba Mate (Misiones)](/es/industry-research/yerba-mate/)
-- Forestoindustria (próximamente)
+- [Forestoindustria (Misiones)](/es/industry-research/forestoindustria/)
 
 ---
 
