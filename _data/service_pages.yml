@@ -21,7 +21,7 @@ corporate:
     lead: "Ayudamos a empresas locales a decidir cómo financiar el negocio, dónde invertir y qué rendimiento pedir, con números que se pueden verificar."
     items_title: "En qué trabajamos"
     items:
-      - { id: investment-projects, title: "Proyectos de inversión", text: "¿Conviene hacer el proyecto? Armamos los flujos de fondos y probamos el VAN, la TIR y el plazo de recupero con distintos supuestos." }
+      - { id: investment-projects, title: "Proyectos de Inversión", text: "¿Conviene hacer el proyecto? Armamos los flujos de fondos y probamos el VAN, la TIR y el plazo de recupero con distintos supuestos." }
       - { id: capital-allocation, title: "Asignación de capital", text: "Cuando hay más de un destino para el dinero, comparamos ampliar, cancelar deuda o repartir dividendos según rendimiento y riesgo." }
       - { id: business-cases, title: "Casos de negocio", text: "Un documento claro para los socios, el directorio o el banco: la decisión, los números que la respaldan y qué puede salir mal." }
       - { id: debt, title: "Deuda y estructura de financiamiento", text: "Plazo, moneda, tasa y garantías de la deuda actual, y la combinación de deuda y capital propio que el flujo de fondos puede sostener." }
@@ -234,7 +234,7 @@ topics:
     - { id: general, label: "Consulta general" }
     - { id: ma, label: "M&A y due diligence" }
     - { id: valuations, label: "Valuación" }
-    - { id: corporate, label: "Finanzas corporativas" }
+    - { id: corporate, label: "Finanzas Corporativas" }
     - { id: operational, label: "Finanzas operativas" }
     - { id: industry, label: "Análisis sectorial" }
     - { id: reports, label: "Informes y suscripción" }

@@ -14,7 +14,7 @@ permalink: /es/privacy/
 
 Última actualización: 9 de diciembre de 2026
 
-Esta política explica qué datos personales recoge MCB Advisor ("nosotros") a través de mcbadvisor.com y de nuestra página de LinkedIn, cómo los usamos y qué derechos tenés. MCB Advisor es una consultora independiente de investigación de acciones y finanzas corporativas con sede en Posadas, Misiones, Argentina.
+Esta política explica qué datos personales recoge MCB Advisor ("nosotros") a través de mcbadvisor.com y de nuestra página de LinkedIn, cómo los usamos y qué derechos tenés. MCB Advisor es una consultora independiente de investigación de acciones y Finanzas Corporativas con sede en Posadas, Misiones, Argentina.
 
 ## Datos que recogemos
 
