@@ -48,7 +48,10 @@ operational:
     example_title: "Operational Finance reviews"
     example_text: "We publish this analysis for three listed companies: Agrometal, Aluar and Grupo Financiero Galicia. Each review has more than 30 indicators, one per page, and is free to download."
     example_btn: "See the reports"
-    example_path: /documents
+    example_path: /operational#reports
+    reports_area: operational
+    reports_title: "Operational Finance reports and tools"
+    reports_text: "Free downloads, newest first. Valuation reports are in Valuations & Capital Markets."
     cta_title: "Want to look at your own company?"
     cta_text: "Write to us and we will tell you which information is needed to start."
     cta_btn: "Contact us"
@@ -68,7 +71,10 @@ operational:
     example_title: "Informes de finanzas operativas"
     example_text: "Publicamos este análisis para tres empresas que cotizan en bolsa: Agrometal, Aluar y Grupo Financiero Galicia. Cada informe tiene más de 30 indicadores, uno por página, y se descarga gratis (en inglés)."
     example_btn: "Ver los informes"
-    example_path: /es/documents
+    example_path: /es/operational#reports
+    reports_area: operational
+    reports_title: "Informes y herramientas de Finanzas Operativas"
+    reports_text: "Descargas gratis, de la más nueva a la más vieja. Los informes de valuación están en Valuaciones y Mercados de Capitales."
     cta_title: "¿Querés mirar tu propia empresa?"
     cta_text: "Escribinos y te decimos qué información hace falta para empezar."
     cta_btn: "Contactanos"

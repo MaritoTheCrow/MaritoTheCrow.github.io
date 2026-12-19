@@ -183,6 +183,7 @@
   url: /assets/reports/GGAL/2026-12-12_GGAL_technical_note_en.pdf
 - id: ggal-2026-12-10-note-pdf
   ticker: GGAL
+  area: operational
   type: note
   date: '2026-12-10'
   format: pdf
@@ -199,6 +200,7 @@
   url: /assets/reports/GGAL/2026-12-10_GGAL_note_en.pdf
 - id: alua-2026-12-10-note-pdf
   ticker: ALUA
+  area: operational
   type: note
   date: '2026-12-10'
   format: pdf
@@ -215,6 +217,7 @@
   url: /assets/reports/ALUA/2026-12-10_ALUA_note_en.pdf
 - id: agro-2026-12-10-note-pdf
   ticker: AGRO
+  area: operational
   type: note
   date: '2026-12-10'
   format: pdf

@@ -24,6 +24,17 @@
 <a class="btn btn--primary" href="{{ P.example_path | relative_url }}">{{ P.example_btn }}</a>
 </section>
 {%- endif %}
+{%- if P.reports_area %}
+{%- include merval/setup.html -%}
+{%- include merval/icons.html -%}
+<section class="sp-reports" id="reports" aria-labelledby="sp-reports">
+<h2 class="mv-h2" id="sp-reports">{{ P.reports_title }}</h2>
+<p>{{ P.reports_text }}</p>
+{%- assign rows = pub_reports | where: 'area', P.reports_area | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign show_ticker = true -%}
+{% include merval/report-table.html %}
+</section>
+{%- endif %}
 <section class="sp-cta" aria-labelledby="sp-cta">
 <h2 class="mv-h2" id="sp-cta">{{ P.cta_title }}</h2>
 <p>{{ P.cta_text }}</p>
