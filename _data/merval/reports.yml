@@ -39,42 +39,59 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/GGAL/2026-12-18_GGAL_technical_note_en.pdf
-- id: alua-2026-12-18-update-pdf
+- id: alua-2026-12-19-update-pdf
   ticker: ALUA
   type: update
-  date: '2026-12-18'
+  date: '2026-12-19'
   format: pdf
-  size_bytes: 2220872
+  size_bytes: 2310692
   access: free
   language: en
   title:
     en: 'Aluar - Company update: A record quarter at the top of the aluminium cycle'
     es: 'Aluar - Actualización: Un trimestre récord en la cima del ciclo del aluminio'
   summary:
-    en: Sell maintained, target ARS 745 (ARS 740 on 8 December), 22% below the price after a 16% rally. Market inputs updated to 16 December; the price implies an 11,0% WACC against our 18,6%. In English.
-    es: Venta mantenida, precio objetivo ARS 745 (ARS 740 el 8 de diciembre), 22% por debajo del precio tras una suba de 16%. Datos de mercado al 16 de diciembre; el precio implica un WACC de 11,0% frente a nuestro 18,6%. Informe en inglés.
-  rating: Sell
-  target_price: 745.0
+    en: Upgrade to Hold, target ARS 958 (ARS 745 on 18 December), 6% above the price. Country risk is now weighted by Aluar's exposure to Argentina (lambda 0,20, 83% of sales exported), so the WACC falls to 12,7% from 18,5%. In English.
+    es: Sube a Mantener, precio objetivo ARS 958 (ARS 745 el 18 de diciembre), 6% por encima del precio. El riesgo país ahora se pondera por la exposición de Aluar a la Argentina (lambda 0,20, exporta el 83% de sus ventas), y el WACC baja a 12,7% desde 18,5%. Informe en inglés.
+  rating: Hold
+  target_price: 958.0
   currency: ARS
   batch: 2026-12
-  url: /assets/reports/ALUA/2026-12-18_ALUA_update_en.pdf
-- id: alua-2026-12-18-technical-note-pdf
+  url: /assets/reports/ALUA/2026-12-19_ALUA_update_en.pdf
+- id: alua-2026-12-19-technical-note-wacc-pdf
   ticker: ALUA
   type: technical_note
-  date: '2026-12-18'
+  date: '2026-12-19'
   format: pdf
-  size_bytes: 311743
+  size_bytes: 361845
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Technical Note: Cost of capital in detail, with country risk weighted by exposure'
+    es: 'Aluar - Nota técnica: El costo del capital en detalle, con el riesgo país ponderado por exposición'
+  summary:
+    en: 'Weighting the 9,08% country premium by Damodaran''s exposure factor (lambda 0,20) cuts the WACC from 18,51% to 12,72% and lifts the target from ARS 747 to ARS 958. Step-by-step calculation, balance-sheet data and comparison with Agrometal, Galicia and Loma Negra.'
+    es: 'Ponderar la prima de riesgo país de 9,08% por el factor de exposición de Damodaran (lambda 0,20) baja el WACC de 18,51% a 12,72% y sube el objetivo de ARS 747 a ARS 958. Cálculo paso a paso, datos de balance y comparación con Agrometal, Galicia y Loma Negra.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-19_ALUA_technical_note_wacc_en.pdf
+- id: alua-2026-12-19-technical-note-pdf
+  ticker: ALUA
+  type: technical_note
+  date: '2026-12-19'
+  format: pdf
+  size_bytes: 307681
   access: free
   language: en
   title:
     en: 'Aluar - Technical Note: What ROE is the market pricing in?'
     es: 'Aluar - Nota técnica: ¿Qué ROE descuenta el mercado?'
   summary:
-    en: 'At 1,05x book the market prices in a 20,1% real ROE, well above Aluar''s 11,4% median of 2019-2026: only 2022-2023 and the 1Q27 quarter clear that bar.'
-    es: 'A 1,05x el valor libro el mercado descuenta un ROE real de 20,1%, muy por encima de la mediana de 11,4% de Aluar en 2019-2026: solo 2022-2023 y el 1T27 superan ese nivel.'
+    en: 'At 0,99x book the market prices in a 12,1% real ROE, close to Aluar''s 11,4% median of 2019-2026 and above the 9,0% we forecast for 2029E. Cost of equity 12,2% real, with country risk weighted by lambda 0,20.'
+    es: 'A 0,99x el valor libro el mercado descuenta un ROE real de 12,1%, cerca de la mediana de 11,4% de Aluar en 2019-2026 y por encima del 9,0% que proyectamos para 2029E. Costo del capital de 12,2% real, con el riesgo país ponderado por lambda 0,20.'
   currency: ARS
   batch: 2026-12
-  url: /assets/reports/ALUA/2026-12-18_ALUA_technical_note_en.pdf
+  url: /assets/reports/ALUA/2026-12-19_ALUA_technical_note_en.pdf
 - id: agro-2026-12-18-update-pdf
   ticker: AGRO
   type: update
