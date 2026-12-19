@@ -6,7 +6,11 @@
 <tr class="rt-row" id="r-{{ r.id }}">
   <td class="rt-date" data-label="{{ L.table.date }}"><time datetime="{{ r.date }}">{{ date_out }}</time></td>
   {%- if show_ticker %}
+  {%- if r.page %}
+  <td class="rt-ticker" data-label="{{ L.table.ticker }}"><a href="{{ r.page[lang] | default: r.page.en | relative_url }}">{{ r.label[lang] | default: r.label.en }}</a></td>
+  {%- else %}
   <td class="rt-ticker" data-label="{{ L.table.ticker }}"><a href="{{ lp | append: '/valuations/merval/' | append: r.ticker | downcase | append: '/' | relative_url }}">{{ r.ticker }}</a></td>
+  {%- endif %}
   {%- endif %}
   <td class="rt-type" data-label="{{ L.table.type }}"><span class="badge badge--type">{{ L.types[r.type] | default: r.type }}</span></td>
   <td class="rt-title" data-label="{{ L.table.title }}"><span class="rt-title__text">{{ rtitle }}</span>{% if rsum %}<span class="rt-title__sum">{{ rsum }}</span>{% endif %}</td>

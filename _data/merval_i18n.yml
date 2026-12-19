@@ -75,6 +75,7 @@ en:
     presentation: "Presentation"
     note: "Technical note"
     technical_note: "Technical note"
+    industry: "Industry research"
   access:
     free: "Free"
     contact: "On request"
@@ -199,6 +200,7 @@ es:
     presentation: "Presentación"
     note: "Nota técnica"
     technical_note: "Nota técnica"
+    industry: "Análisis sectorial"
   access:
     free: "Gratis"
     contact: "A pedido"

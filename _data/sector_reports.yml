@@ -1,0 +1,36 @@
+# Industry (sector) reports shown in the Operational Finance list. Same fields as merval/reports.yml,
+# plus page (industry page per language) and label (sector name shown instead of a ticker).
+- id: sector-yerba-mate-2026-12-18
+  type: industry
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 1970316
+  access: free
+  language: es
+  area: operational
+  label: { en: "Yerba mate", es: "Yerba mate" }
+  page: { en: /industry-research/yerba-mate/, es: /es/industry-research/yerba-mate/ }
+  title:
+    en: 'Yerba mate industry in Misiones - Sector analysis'
+    es: 'Industria de la yerba mate en Misiones - Análisis sectorial'
+  summary:
+    en: 'Record harvest, low green-leaf price, and exports and consumption slowly rebalancing the market. In Spanish.'
+    es: 'Cosecha récord, hoja verde barata, y exportación y consumo que de a poco equilibran el mercado.'
+  url: /assets/sector/2026-12-18_yerba-mate_analisis-sectorial_es.pdf
+- id: sector-forestry-wood-2026-12-18
+  type: industry
+  date: '2026-12-18'
+  format: pdf
+  size_bytes: 1179930
+  access: free
+  language: es
+  area: operational
+  label: { en: "Forestry and wood", es: "Forestoindustria" }
+  page: { en: /industry-research/forestry-wood/, es: /es/industry-research/forestoindustria/ }
+  title:
+    en: 'Forestry and wood industry in Misiones - Sector analysis'
+    es: 'Forestoindustria en Misiones - Análisis sectorial'
+  summary:
+    en: 'A record forest and exports concentrated in pulp: what official data shows and what is still missing. In Spanish.'
+    es: 'Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver.'
+  url: /assets/sector/2026-12-18_forestoindustria_analisis-sectorial_es.pdf

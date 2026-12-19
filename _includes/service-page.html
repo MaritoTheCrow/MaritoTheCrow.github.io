@@ -30,7 +30,8 @@
 <section class="sp-reports" id="reports" aria-labelledby="sp-reports">
 <h2 class="mv-h2" id="sp-reports">{{ P.reports_title }}</h2>
 <p>{{ P.reports_text }}</p>
-{%- assign rows = pub_reports | where: 'area', P.reports_area | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign op_sector = site.data.sector_reports | where: 'area', P.reports_area -%}
+{%- assign rows = pub_reports | where: 'area', P.reports_area | concat: op_sector | where: 'access', 'free' | sort: 'date' | reverse -%}
 {%- assign show_ticker = true -%}
 {% include merval/report-table.html %}
 </section>
