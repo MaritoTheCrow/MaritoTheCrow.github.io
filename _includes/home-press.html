@@ -1,0 +1,18 @@
+{%- include merval/setup.html -%}
+{%- assign items = site.data.press | sort: 'date' | reverse -%}
+{%- if items.size > 0 %}
+<section class="home-section home-section--press" id="press" aria-labelledby="press-heading">
+  <div class="home-section__shell">
+    <h2 class="home-block__title" id="press-heading">{{ t.press_title }}</h2>
+    <p class="press-intro">{{ t.press_intro }}</p>
+    <div class="press-carousel" data-press>
+      <button class="press-nav press-nav--prev" type="button" aria-label="{{ t.press_prev }}" data-press-prev>‹</button>
+      <div class="press-track" data-press-track tabindex="0" role="region" aria-label="{{ t.press_title }}">
+{% include press-cards.html %}
+      </div>
+      <button class="press-nav press-nav--next" type="button" aria-label="{{ t.press_next }}" data-press-next>›</button>
+    </div>
+    <p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/press' | relative_url }}">{{ t.press_all }}</a></p>
+  </div>
+</section>
+{%- endif %}

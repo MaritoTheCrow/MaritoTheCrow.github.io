@@ -2,7 +2,7 @@
 layout: default
 title: MCB Advisor | Home
 home: true
-scripts: [contact]
+scripts: [contact, press]
 ---
 
 {% include home-sections.html %}

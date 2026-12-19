@@ -1,0 +1,21 @@
+# Media appearances shown on the home page ("In the press" / "En los medios") and on /press.
+# To add one: copy a block, paste the link, outlet, headline, date (YYYY-MM-DD) and the article's photo link
+# (the og:image of the page). Newest first is automatic.
+- url: https://economis.com.ar/la-yerba-atrapada-entre-la-sobreoferta-y-la-desregulacion-el-productor-perdio-el-51-del-precio-real/
+  outlet: Economis
+  title: "La yerba atrapada entre la sobreoferta y la desregulación: el productor perdió el 51% del precio real"
+  date: '2026-12-19'
+  image: https://economis.com.ar/wp-content/uploads/2026/12/yerba.webp
+  topic: { en: "Yerba mate", es: "Yerba mate" }
+- url: https://economis.com.ar/misiones-potencia-forestal-una-industria-que-genera-uno-de-cada-cinco-pesos-industriales-entre-la-exportacion-y-la-crisis-de-los-aserraderos/
+  outlet: Economis
+  title: "Misiones, potencia forestal: una industria que genera uno de cada cinco pesos industriales, entre la exportación y la crisis de los aserraderos"
+  date: '2026-12-19'
+  image: https://economis.com.ar/wp-content/uploads/2026/01/misiones-forestal.png
+  topic: { en: "Forestry and wood", es: "Forestoindustria" }
+- url: https://www.fracran.com.ar/noticias/2026-12-18-yerba-excedente-2024-precio-misiones
+  outlet: Fracrán Noticias
+  title: "Yerba: estiman que el exceso de 2024 aún frena el precio"
+  date: '2026-12-18'
+  image: https://www.fracran.com.ar/assets/2026/12/2026-12-18-yerba-excedente-2024-precio-misiones.jpg
+  topic: { en: "Yerba mate", es: "Yerba mate" }

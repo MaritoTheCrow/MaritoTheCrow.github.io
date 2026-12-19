@@ -1,0 +1,16 @@
+{%- comment -%} In: items (press entries), lang, t. One card per media appearance. {%- endcomment -%}
+{%- for p in items %}
+{%- assign date_in = p.date -%}{%- include merval/date.html -%}
+<article class="press-card">
+  <a class="press-card__media" href="{{ p.url }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+    <span class="press-card__fallback">{{ p.outlet }}</span>
+    {%- if p.image %}<img class="press-card__img" src="{{ p.image }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">{% endif %}
+  </a>
+  <div class="press-card__body">
+    <p class="press-card__meta"><span class="press-card__outlet">{{ p.outlet }}</span> · <time datetime="{{ p.date }}">{{ date_out }}</time></p>
+    <h3 class="press-card__title"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a></h3>
+    <p class="press-card__topic">{{ p.topic[lang] | default: p.topic.en }}</p>
+    <p class="press-card__cta"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ t.press_read }} <span aria-hidden="true">→</span><span class="visually-hidden"> — {{ p.title }} ({{ t.press_new_tab }})</span></a></p>
+  </div>
+</article>
+{%- endfor %}
