@@ -29,11 +29,13 @@
     {% assign en_url = page.url | replace_first: '/es', '' %}
     {% if en_url == '' %}{% assign en_url = '/' %}{% endif %}
     {% assign es_url = page.url %}
+    {% if page.alt_url %}{% assign en_url = page.alt_url %}{% endif %}
   {% else %}
     {% assign t = site.data.en %}
     {% assign lp = '' %}
     {% assign en_url = page.url %}
     {% assign es_url = '/es' | append: page.url %}
+    {% if page.alt_url %}{% assign es_url = page.alt_url %}{% endif %}
   {% endif %}
   {% if page.lang == 'es' %}{% assign amp_word = ' y ' %}{% else %}{% assign amp_word = ' and ' %}{% endif %}
   {% assign meta_title = page.title | default: site.title %}

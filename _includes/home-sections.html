@@ -69,17 +69,7 @@
     <div class="pc-grid__contact-col" id="get-in-touch">
       <h2 class="pc-grid__contact-title">{{ t.contact_title }}</h2>
       <p class="pc-grid__contact-desc">{{ t.contact_desc }} <a href="{% if page.lang == 'es' %}{{ '/es/about' | relative_url }}{% else %}{{ '/about' | relative_url }}{% endif %}#contact">{{ t.contact_desc_link }}</a>.</p>
-      <form class="contact-form" action="https://formsubmit.co/{{ site.contact_form_email }}" method="POST">
-        <input type="hidden" name="_subject" value="MCB Advisor — Website inquiry">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="contact-form__label" for="contact-name">{{ t.contact_label_name }}</label>
-        <input class="contact-form__input" id="contact-name" name="name" type="text" required placeholder="{{ t.contact_placeholder_name }}">
-        <label class="contact-form__label" for="contact-email">{{ t.contact_label_email }}</label>
-        <input class="contact-form__input" id="contact-email" name="email" type="email" required placeholder="you@example.com">
-        <label class="contact-form__label" for="contact-message">{{ t.contact_label_message }}</label>
-        <textarea class="contact-form__textarea" id="contact-message" name="message" rows="5" required placeholder="{{ t.contact_placeholder_message }}"></textarea>
-        <button class="home-cta-button home-cta-button--submit" type="submit">{{ t.contact_btn }}</button>
-      </form>
+      {% include contact-form.html %}
     </div>
 
   </div>

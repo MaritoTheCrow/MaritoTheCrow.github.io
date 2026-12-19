@@ -5,7 +5,7 @@
   description: "Discounted cash flow, trading comparables, and scenario analysis tailored to your reporting needs."
 - title: Due Diligence
   image: "/2.png"
-  path: /ma
+  path: /ma#due-diligence
   description: "Financial and operational deep dives before transactions to surface risks, liabilities, and value drivers."
 - title: Operational Finance
   image: "/Operational Finance.jpg"
@@ -13,5 +13,5 @@
   description: "Cash flow, working capital, and KPI dashboards aligned with day-to-day strategy."
 - title: Investment Projects
   image: "/4.jpg"
-  path: /corporate
+  path: /corporate#investment-projects
   description: "Business cases, capital allocation, and prioritization for growth and return objectives."

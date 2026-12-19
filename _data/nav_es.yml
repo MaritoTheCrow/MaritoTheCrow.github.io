@@ -5,6 +5,8 @@
       path: /es/ma
     - title: Due Diligence
       path: /es/ma#due-diligence
+    - title: Estructuras de Pago
+      path: /es/ma#payment-structures
     - title: Estructuración de Deals
       path: /es/ma#deal-structuring
 
@@ -48,11 +50,18 @@
     - title: Forestoindustria (Misiones)
       path: /es/industry-research/forestoindustria/
 
-- title: Sobre Nosotros
-  path: /es/about
-
-- title: Contacto
-  path: "/es/about#contact"
-
 - title: Informes
   path: /es/documents
+  dropdown:
+    - title: Todos los informes
+      path: /es/documents
+    - title: Análisis Merval
+      path: /es/valuations/merval/
+
+- title: Nosotros y Contacto
+  path: /es/about
+  dropdown:
+    - title: Sobre MCB Advisor
+      path: /es/about
+    - title: Formulario de contacto
+      path: "/es/about#contact"

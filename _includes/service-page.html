@@ -27,6 +27,6 @@
 <section class="sp-cta" aria-labelledby="sp-cta">
 <h2 class="mv-h2" id="sp-cta">{{ P.cta_title }}</h2>
 <p>{{ P.cta_text }}</p>
-<p class="page-cta"><a class="btn btn--secondary" href="{{ lp | append: '/about' | relative_url }}#contact">{{ P.cta_btn }}</a></p>
+<p class="page-cta"><a class="btn btn--secondary" href="{{ lp | append: '/about' | relative_url }}?topic={{ P.topic | default: 'general' }}#contact">{{ P.cta_btn }}</a></p>
 </section>
 </div>

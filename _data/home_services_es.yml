@@ -4,7 +4,7 @@
   description: "Flujo de caja descontado, comparables de mercado y análisis de escenarios adaptados a tus necesidades."
 - title: Due Diligence
   image: "/2.png"
-  path: /es/ma
+  path: /es/ma#due-diligence
   description: "Análisis financiero y operativo previo a transacciones para identificar riesgos, pasivos y generadores de valor."
 - title: Finanzas Operativas
   image: "/Operational Finance.jpg"
@@ -12,5 +12,5 @@
   description: "Flujo de caja, capital de trabajo y dashboards de KPIs alineados con la estrategia del día a día."
 - title: Proyectos de Inversión
   image: "/4.jpg"
-  path: /es/corporate
+  path: /es/corporate#investment-projects
   description: "Casos de negocio, asignación de capital y priorización para objetivos de crecimiento y rentabilidad."

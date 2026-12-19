@@ -1429,3 +1429,14 @@ body.mv-modal-open { overflow: hidden; }
 .sp-example { margin: var(--space-7) 0; }
 .sp-example .feature-block__title { line-height: 1.25; }
 .sp-cta { margin-top: var(--space-7); }
+
+/* ---------- industry + about pages ---------- */
+.main-content .sp-card__link { color: var(--mcb-maroon); text-decoration: none; }
+.main-content .sp-card__link:hover { color: var(--mcb-crimson); text-decoration: underline; }
+.sp-card__more { margin: auto 0 0; padding-top: var(--space-2); }
+.ab-who { display: flex; gap: var(--space-6); align-items: flex-start; margin-top: var(--space-6); }
+.ab-who__photo { width: 180px; height: auto; border-radius: var(--radius-md); flex: 0 0 auto; }
+.ab-who > div { flex: 1 1 auto; }
+.ab-areas { display: flex; flex-wrap: wrap; gap: var(--space-3); list-style: none; padding: 0 !important; }
+.ab-contact .contact-form { max-width: 640px; }
+@media (max-width: 767px) { .ab-who { flex-direction: column; align-items: center; } }

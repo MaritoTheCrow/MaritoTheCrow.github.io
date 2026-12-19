@@ -5,15 +5,4 @@ description: "Data-driven sector analysis: yerba mate (Misiones), forestry and w
 permalink: /industry-research/
 ---
 
-# Industry Research
-
-Data-driven sector analysis.
-
----
-
-- [Yerba Mate (Misiones)](/industry-research/yerba-mate/)
-- [Forestry & Wood (Misiones)](/industry-research/forestry-wood/)
-
----
-
-[← Back to Home](/)
+{% include industry-page.html %}

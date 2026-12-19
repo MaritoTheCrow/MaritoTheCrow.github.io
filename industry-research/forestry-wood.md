@@ -3,6 +3,7 @@ layout: default
 title: Forestry & Wood Industry — Misiones
 description: "Sector analysis of the forestry and wood industry in Misiones: forest, roundwood, exports and jobs."
 permalink: /industry-research/forestry-wood/
+alt_url: /es/industry-research/forestoindustria/
 ---
 <div class="mv">
 <header class="mv-hero">

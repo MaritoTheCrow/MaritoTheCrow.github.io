@@ -1,0 +1,39 @@
+{%- if page.lang == 'es' -%}{%- assign P = site.data.service_pages.about.es -%}{%- assign lp = '/es' -%}{%- assign S = site.data.home_services_es -%}{%- else -%}{%- assign P = site.data.service_pages.about.en -%}{%- assign lp = '' -%}{%- assign S = site.data.home_services -%}{%- endif -%}
+{%- assign profile_url = site.profile_image | relative_url | replace: ' ', '%20' -%}
+<div class="mv">
+<header class="mv-hero">
+<h1 class="mv-title">{{ P.heading }}</h1>
+<p class="mv-lead">{{ P.lead }}</p>
+<blockquote class="mv-quote">{% if page.lang == 'es' %}{{ site.data.es.footer_quote }}{% else %}{{ site.data.en.footer_quote }}{% endif %}</blockquote>
+</header>
+<section class="ab-who" aria-labelledby="ab-who">
+<img class="ab-who__photo" src="{{ profile_url }}" alt="Mario César Bogado" loading="lazy" decoding="async">
+<div>
+<h2 class="mv-h2" id="ab-who">{{ P.who_title }}</h2>
+<p>{{ P.who_text }}</p>
+<p><a href="https://www.linkedin.com/in/mario-bogado-702a9a17/" target="_blank" rel="noopener noreferrer">{{ P.linkedin }}</a></p>
+</div>
+</section>
+<section class="mv-section" aria-labelledby="ab-how">
+<h2 class="mv-h2" id="ab-how">{{ P.how_title }}</h2>
+<div class="sp-grid">
+{%- for it in P.how %}
+<article class="mv-card"><h3 class="sp-card__title">{{ it.title }}</h3><p class="sp-card__text">{{ it.text }}</p></article>
+{%- endfor %}
+</div>
+</section>
+<section class="mv-section" aria-labelledby="ab-areas">
+<h2 class="mv-h2" id="ab-areas">{{ P.areas_title }}</h2>
+<ul class="ab-areas">
+{%- for s in S %}
+<li><a class="btn btn--outline" href="{{ s.path | relative_url }}">{{ s.title }}</a></li>
+{%- endfor %}
+</ul>
+</section>
+<section class="mv-section ab-contact" id="contact" aria-labelledby="ab-contact">
+<h2 class="mv-h2" id="ab-contact">{{ P.contact_title }}</h2>
+<p>{{ P.contact_text }}</p>
+{% include contact-form.html %}
+<p class="mv-note">{{ P.email_label }} <a href="mailto:{{ site.contact_form_email }}">{{ site.contact_form_email }}</a></p>
+</section>
+</div>

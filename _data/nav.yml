@@ -5,6 +5,8 @@
       path: /ma
     - title: Due Diligence
       path: /ma#due-diligence
+    - title: Payment Structures
+      path: /ma#payment-structures
     - title: Deal Structuring
       path: /ma#deal-structuring
 
@@ -48,11 +50,18 @@
     - title: Forestry & Wood (Misiones)
       path: /industry-research/forestry-wood/
 
-- title: About Us
-  path: /about
-
-- title: Contact
-  path: "/about#contact"
-
 - title: Reports
   path: /documents
+  dropdown:
+    - title: All reports
+      path: /documents
+    - title: Merval Analysis
+      path: /valuations/merval/
+
+- title: About & Contact
+  path: /about
+  dropdown:
+    - title: About MCB Advisor
+      path: /about
+    - title: Contact form
+      path: "/about#contact"

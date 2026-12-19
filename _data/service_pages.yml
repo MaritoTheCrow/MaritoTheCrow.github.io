@@ -15,6 +15,7 @@ corporate:
     cta_title: "Have a decision to make?"
     cta_text: "Tell us what you are evaluating and we will reply with the information we would need."
     cta_btn: "Contact us"
+    topic: corporate
   es:
     heading: "Finanzas Corporativas"
     lead: "Ayudamos a empresas locales a decidir cómo financiar el negocio, dónde invertir y qué rendimiento pedir, con números que se pueden verificar."
@@ -29,6 +30,7 @@ corporate:
     cta_title: "¿Tenés que tomar una decisión?"
     cta_text: "Contanos qué estás evaluando y te respondemos con la información que necesitaríamos."
     cta_btn: "Contactanos"
+    topic: corporate
 
 operational:
   en:
@@ -50,6 +52,7 @@ operational:
     cta_title: "Want to look at your own company?"
     cta_text: "Write to us and we will tell you which information is needed to start."
     cta_btn: "Contact us"
+    topic: operational
   es:
     heading: "Finanzas Operativas"
     lead: "Una empresa puede ganar plata y aun así quedarse sin caja. Medimos dónde se traba el dinero en la operación diaria y qué conviene cambiar."
@@ -69,6 +72,7 @@ operational:
     cta_title: "¿Querés mirar tu propia empresa?"
     cta_text: "Escribinos y te decimos qué información hace falta para empezar."
     cta_btn: "Contactanos"
+    topic: operational
 
 valuations:
   en:
@@ -88,6 +92,7 @@ valuations:
     cta_title: "Need a valuation?"
     cta_text: "For a sale, a new partner, a merger or an internal decision. Tell us the purpose and we will propose the method."
     cta_btn: "Contact us"
+    topic: valuations
   es:
     heading: "Valuaciones y Mercados de Capitales"
     lead: "¿Cuánto vale una empresa y qué tiene que pasar para que ese valor se sostenga? Respondemos con más de un método y con los supuestos a la vista."
@@ -105,3 +110,125 @@ valuations:
     cta_title: "¿Necesitás una valuación?"
     cta_text: "Para una venta, un socio nuevo, una fusión o una decisión interna. Contanos el objetivo y te proponemos el método."
     cta_btn: "Contactanos"
+    topic: valuations
+
+ma:
+  en:
+    heading: "Mergers & Acquisitions"
+    lead: "Buying, selling or merging a company is decided on a few numbers. We make sure they are right, explained and ready to negotiate."
+    items_title: "How we help"
+    items:
+      - { id: mergers-acquisitions, title: "Company valuation for a deal", text: "A value range backed by cash flow, multiples and comparable deals, to know where to start and where to stop." }
+      - { id: payment-structures, title: "Payment structures", text: "Cash up front, installments, earn-outs or shares: what each option is worth today and the risk it carries." }
+      - { id: due-diligence, title: "Financial due diligence", text: "We check that the profit is recurring, how much working capital the business needs and how much debt it really has." }
+      - { id: dd-checklist, title: "Due diligence checklist", text: "The list of documents to request and the questions to ask, ordered by how much they can change the price." }
+      - { id: deal-structuring, title: "Deal structuring", text: "Asset or share purchase, timing and guarantees, compared by the money each party ends up with." }
+      - { id: tax-legal, title: "Tax and legal side", text: "We work with your lawyer and accountant so that the numbers and the contract say the same thing." }
+    example_eyebrow: "Where it starts"
+    example_title: "A valuation you can defend"
+    example_text: "Every deal starts with a value. See how we value companies, with the assumptions in plain sight."
+    example_btn: "See valuations"
+    example_path: /valuations/
+    cta_title: "Evaluating a deal?"
+    cta_text: "Tell us whether you are buying, selling or merging, and we will reply with the first steps."
+    cta_btn: "Contact us"
+    topic: ma
+  es:
+    heading: "Fusiones y Adquisiciones"
+    lead: "Comprar, vender o fusionar una empresa se decide con pocos números. Nos aseguramos de que estén bien, explicados y listos para negociar."
+    items_title: "Cómo ayudamos"
+    items:
+      - { id: mergers-acquisitions, title: "Valuación para la operación", text: "Un rango de valor respaldado por flujo de fondos, múltiplos y operaciones comparables, para saber dónde empezar y dónde frenar." }
+      - { id: payment-structures, title: "Estructuras de pago", text: "Contado, cuotas, pagos atados a resultados o acciones: cuánto vale hoy cada opción y qué riesgo trae." }
+      - { id: due-diligence, title: "Due diligence financiero", text: "Revisamos que la ganancia sea recurrente, cuánto capital de trabajo necesita el negocio y cuánta deuda tiene de verdad." }
+      - { id: dd-checklist, title: "Checklist de due diligence", text: "La lista de documentos a pedir y las preguntas a hacer, ordenadas según cuánto pueden mover el precio." }
+      - { id: deal-structuring, title: "Estructuración de la operación", text: "Compra de activos o de acciones, plazos y garantías, comparados según el dinero con el que termina cada parte." }
+      - { id: tax-legal, title: "Lado impositivo y legal", text: "Trabajamos con tu abogado y tu contador para que los números y el contrato digan lo mismo." }
+    example_eyebrow: "Por dónde empieza"
+    example_title: "Una valuación que se puede defender"
+    example_text: "Toda operación empieza por un valor. Mirá cómo valuamos empresas, con los supuestos a la vista."
+    example_btn: "Ver valuaciones"
+    example_path: /es/valuations/
+    cta_title: "¿Estás evaluando una operación?"
+    cta_text: "Contanos si comprás, vendés o te fusionás, y te respondemos con los primeros pasos."
+    cta_btn: "Contactanos"
+    topic: ma
+
+industry:
+  en:
+    heading: "Industry Research"
+    lead: "The industries that move the economy of Misiones, measured with official data. Each report is free to download."
+    items_title: "Reports"
+    open: "Read the summary"
+    sectors:
+      - { title: "Yerba mate", path: /industry-research/yerba-mate/, text: "Record harvest, low green-leaf price, and exports and consumption slowly rebalancing the market." }
+      - { title: "Forestry and wood", path: /industry-research/forestry-wood/, text: "A record forest and exports concentrated in pulp: what official data shows and what is still missing." }
+    note: "Reports are in Spanish for now."
+    cta_title: "Want an industry analyzed?"
+    cta_text: "Tell us which sector of Misiones matters to your business."
+    cta_btn: "Contact us"
+    topic: industry
+  es:
+    heading: "Análisis Sectorial"
+    lead: "Las industrias que mueven la economía de Misiones, medidas con datos oficiales. Cada informe se descarga gratis."
+    items_title: "Informes"
+    open: "Ver el resumen"
+    sectors:
+      - { title: "Yerba mate", path: /es/industry-research/yerba-mate/, text: "Cosecha récord, hoja verde barata, y exportación y consumo que de a poco equilibran el mercado." }
+      - { title: "Forestoindustria", path: /es/industry-research/forestoindustria/, text: "Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver." }
+    note: ""
+    cta_title: "¿Querés que analicemos una industria?"
+    cta_text: "Contanos qué sector de Misiones le importa a tu negocio."
+    cta_btn: "Contactanos"
+    topic: industry
+
+about:
+  en:
+    heading: "About MCB Advisor"
+    lead: "MCB Advisor is a boutique advisory firm based in Posadas, Misiones, Argentina, with 15 years of experience in Corporate Finance, M&A and technical valuations."
+    who_title: "Who we are"
+    who_text: "Mario Cesar Bogado, financial analyst, leads every engagement from the first number to the final report."
+    linkedin: "LinkedIn profile"
+    how_title: "How we work"
+    how:
+      - { title: "Data first", text: "Every conclusion comes from audited figures or official statistics, and the source is cited." }
+      - { title: "Assumptions in plain sight", text: "Models are open to review. You can see what moves the result and by how much." }
+      - { title: "Plain language", text: "Reports explain what the numbers mean for the decision, not only the numbers." }
+    areas_title: "What we do"
+    contact_title: "Contact"
+    contact_text: "Choose a topic and write your message. We reply by email."
+    email_label: "Or write directly to"
+  es:
+    heading: "Sobre MCB Advisor"
+    lead: "MCB Advisor es una consultora boutique con sede en Posadas, Misiones, Argentina, con 15 años de experiencia en Finanzas Corporativas, M&A y valuaciones técnicas."
+    who_title: "Quiénes somos"
+    who_text: "Mario César Bogado, analista financiero, lleva cada trabajo desde el primer número hasta el informe final."
+    linkedin: "Perfil de LinkedIn"
+    how_title: "Cómo trabajamos"
+    how:
+      - { title: "Primero los datos", text: "Cada conclusión sale de cifras auditadas o estadísticas oficiales, y se cita la fuente." }
+      - { title: "Supuestos a la vista", text: "Los modelos se pueden revisar. Se ve qué mueve el resultado y cuánto." }
+      - { title: "Lenguaje claro", text: "Los informes explican qué significan los números para la decisión, no solo los números." }
+    areas_title: "Qué hacemos"
+    contact_title: "Contacto"
+    contact_text: "Elegí un tema y escribí tu mensaje. Respondemos por correo."
+    email_label: "O escribí directo a"
+
+# Topics of the contact form (the service pages open it with their topic already selected)
+topics:
+  en:
+    - { id: general, label: "General question" }
+    - { id: ma, label: "M&A and due diligence" }
+    - { id: valuations, label: "Valuation" }
+    - { id: corporate, label: "Corporate finance" }
+    - { id: operational, label: "Operational finance" }
+    - { id: industry, label: "Industry research" }
+    - { id: reports, label: "Reports and subscription" }
+  es:
+    - { id: general, label: "Consulta general" }
+    - { id: ma, label: "M&A y due diligence" }
+    - { id: valuations, label: "Valuación" }
+    - { id: corporate, label: "Finanzas corporativas" }
+    - { id: operational, label: "Finanzas operativas" }
+    - { id: industry, label: "Análisis sectorial" }
+    - { id: reports, label: "Informes y suscripción" }

@@ -4,6 +4,7 @@ title: Forestoindustria — Misiones
 description: "Análisis sectorial de la industria maderera de Misiones: bosque, rollizos, exportaciones y empleo."
 lang: es
 permalink: /es/industry-research/forestoindustria/
+alt_url: /industry-research/forestry-wood/
 ---
 <div class="mv">
 <header class="mv-hero">
