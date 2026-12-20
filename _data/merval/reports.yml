@@ -58,6 +58,23 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/AGRO/2026-12-19_AGRO_update_en.pdf
+- id: agro-2026-12-19-technical-note-wacc-pdf
+  ticker: AGRO
+  type: technical_note
+  date: '2026-12-19'
+  format: pdf
+  size_bytes: 364118
+  access: free
+  language: en
+  title:
+    en: 'Agrometal - Technical Note: Our WACC vs the market-implied WACC'
+    es: 'Agrometal - Nota técnica: Nuestro WACC frente al WACC implícito del mercado'
+  summary:
+    en: 'Our 17,22% WACC against the 24,72% the share price implies with the same forecasts, equivalent to about 2.110 bp of country risk. Every input with its source, sensitivity of the value to the WACC, why lambda is not applied, and the same test for Aluar, Galicia and Loma Negra.'
+    es: 'Nuestro WACC de 17,22% frente al 24,72% que implica el precio con las mismas proyecciones, equivalente a unos 2.110 pb de riesgo país. Cada dato con su fuente, sensibilidad del valor al WACC, por qué no se aplica lambda y la misma prueba para Aluar, Galicia y Loma Negra.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/AGRO/2026-12-19_AGRO_technical_note_wacc_en.pdf
 - id: agro-2026-12-19-technical-note-pdf
   ticker: AGRO
   type: technical_note
