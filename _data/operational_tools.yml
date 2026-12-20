@@ -1,0 +1,434 @@
+# Operational Finance technical notes and example Excel files (EN / ES). Shown in the Operational Finance list,
+# each page shows the files in its own language. Same fields as merval/reports.yml, plus page and label; order sorts the list.
+- id: of-1-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 11
+  format: pdf
+  size_bytes: 1194153
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Operating cash flow', es: 'Flujo de caja operativo' }
+  page: { en: /operational#cashflow, es: /es/operational#cashflow }
+  title:
+    en: 'Technical note 1 - Operating cash flow'
+    es: 'Nota técnica 1 - Flujo de caja operativo'
+  summary:
+    en: 'From profit to cash: why a profitable company can run out of money. Direct and indirect methods, the bridge from EBITDA, free cash flow, quality of earnings and the Argentine specifics (inflation, withholdings, e-cheques).'
+    es: 'De la ganancia a la caja: por qué una empresa rentable puede quedarse sin plata. Método directo e indirecto, el puente desde el EBITDA, flujo libre, calidad de la ganancia y lo propio de Argentina (inflación, retenciones, e-cheq).'
+  url: /assets/operational/1_Flujo_de_Caja_Operativo_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-1-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 11
+  format: pdf
+  size_bytes: 1187283
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Operating cash flow', es: 'Flujo de caja operativo' }
+  page: { en: /operational#cashflow, es: /es/operational#cashflow }
+  title:
+    en: 'Technical note 1 - Operating cash flow'
+    es: 'Nota técnica 1 - Flujo de caja operativo'
+  summary:
+    en: 'From profit to cash: why a profitable company can run out of money. Direct and indirect methods, the bridge from EBITDA, free cash flow, quality of earnings and the Argentine specifics (inflation, withholdings, e-cheques).'
+    es: 'De la ganancia a la caja: por qué una empresa rentable puede quedarse sin plata. Método directo e indirecto, el puente desde el EBITDA, flujo libre, calidad de la ganancia y lo propio de Argentina (inflación, retenciones, e-cheq).'
+  url: /assets/operational/1_Operating_Cash_Flow_Technical_Note_EN_2026-12-19.pdf
+- id: of-1-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 12
+  format: xlsx
+  size_bytes: 22557
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Operating cash flow', es: 'Flujo de caja operativo' }
+  page: { en: /operational#cashflow, es: /es/operational#cashflow }
+  title:
+    en: 'Example Excel file for technical note 1 - Operating cash flow'
+    es: 'Excel de ejemplo de la nota técnica 1 - Flujo de caja operativo'
+  summary:
+    en: 'Both methods side by side with live formulas and a CHK = 0 control; replace the blue cells with your company''s figures.'
+    es: 'Los dos métodos con fórmulas a la vista y el control CHK = 0; se reemplazan las celdas azules con los números de su empresa.'
+  url: /assets/operational/1_Flujo_de_Caja_Operativo_Ejemplo.xlsx
+- id: of-1-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 12
+  format: xlsx
+  size_bytes: 22443
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Operating cash flow', es: 'Flujo de caja operativo' }
+  page: { en: /operational#cashflow, es: /es/operational#cashflow }
+  title:
+    en: 'Example Excel file for technical note 1 - Operating cash flow'
+    es: 'Excel de ejemplo de la nota técnica 1 - Flujo de caja operativo'
+  summary:
+    en: 'Both methods side by side with live formulas and a CHK = 0 control; replace the blue cells with your company''s figures.'
+    es: 'Los dos métodos con fórmulas a la vista y el control CHK = 0; se reemplazan las celdas azules con los números de su empresa.'
+  url: /assets/operational/1_Operating_Cash_Flow_Example.xlsx
+- id: of-2-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 21
+  format: pdf
+  size_bytes: 1198341
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Working capital', es: 'Capital de trabajo' }
+  page: { en: /operational#working-capital, es: /es/operational#working-capital }
+  title:
+    en: 'Technical note 2 - Working capital'
+    es: 'Nota técnica 2 - Capital de trabajo'
+  summary:
+    en: 'How much money the operation ties up, what it costs and how to release it. Receivables, inventories, payables and advances; receivables ageing, the cost of carrying working capital and the levers that release cash.'
+    es: 'Cuánto dinero inmoviliza la operación, cuánto cuesta y cómo liberarlo. Créditos, inventarios, proveedores y anticipos; antigüedad de deudores, el costo de mantener el capital de trabajo y las palancas que liberan caja.'
+  url: /assets/operational/2_Capital_de_Trabajo_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-2-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 21
+  format: pdf
+  size_bytes: 1198290
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Working capital', es: 'Capital de trabajo' }
+  page: { en: /operational#working-capital, es: /es/operational#working-capital }
+  title:
+    en: 'Technical note 2 - Working capital'
+    es: 'Nota técnica 2 - Capital de trabajo'
+  summary:
+    en: 'How much money the operation ties up, what it costs and how to release it. Receivables, inventories, payables and advances; receivables ageing, the cost of carrying working capital and the levers that release cash.'
+    es: 'Cuánto dinero inmoviliza la operación, cuánto cuesta y cómo liberarlo. Créditos, inventarios, proveedores y anticipos; antigüedad de deudores, el costo de mantener el capital de trabajo y las palancas que liberan caja.'
+  url: /assets/operational/2_Working_Capital_Technical_Note_EN_2026-12-19.pdf
+- id: of-2-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 22
+  format: xlsx
+  size_bytes: 22699
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Working capital', es: 'Capital de trabajo' }
+  page: { en: /operational#working-capital, es: /es/operational#working-capital }
+  title:
+    en: 'Example Excel file for technical note 2 - Working capital'
+    es: 'Excel de ejemplo de la nota técnica 2 - Capital de trabajo'
+  summary:
+    en: 'Working capital, ageing with allowance, a levers simulator and the cash needed to grow.'
+    es: 'Capital de trabajo, antigüedad con previsión, simulador de palancas y la caja que pide crecer.'
+  url: /assets/operational/2_Capital_de_Trabajo_Ejemplo.xlsx
+- id: of-2-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 22
+  format: xlsx
+  size_bytes: 22542
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Working capital', es: 'Capital de trabajo' }
+  page: { en: /operational#working-capital, es: /es/operational#working-capital }
+  title:
+    en: 'Example Excel file for technical note 2 - Working capital'
+    es: 'Excel de ejemplo de la nota técnica 2 - Capital de trabajo'
+  summary:
+    en: 'Working capital, ageing with allowance, a levers simulator and the cash needed to grow.'
+    es: 'Capital de trabajo, antigüedad con previsión, simulador de palancas y la caja que pide crecer.'
+  url: /assets/operational/2_Working_Capital_Example.xlsx
+- id: of-3-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 31
+  format: pdf
+  size_bytes: 1260895
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Cash cycle', es: 'Ciclo de caja' }
+  page: { en: /operational#cash-cycle, es: /es/operational#cash-cycle }
+  title:
+    en: 'Technical note 3 - Cash cycle'
+    es: 'Nota técnica 3 - Ciclo de caja'
+  summary:
+    en: 'How many days each sale has to be financed. Days to collect, of inventory and to pay, step by step; the value of a day, the cycle by type of business and a plan to shorten it.'
+    es: 'Cuántos días hay que financiar cada venta. Días de cobro, de inventario y de pago, paso a paso; el valor de un día, el ciclo según el negocio y un plan para acortarlo.'
+  url: /assets/operational/3_Ciclo_de_Caja_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-3-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 31
+  format: pdf
+  size_bytes: 1255326
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Cash cycle', es: 'Ciclo de caja' }
+  page: { en: /operational#cash-cycle, es: /es/operational#cash-cycle }
+  title:
+    en: 'Technical note 3 - Cash cycle'
+    es: 'Nota técnica 3 - Ciclo de caja'
+  summary:
+    en: 'How many days each sale has to be financed. Days to collect, of inventory and to pay, step by step; the value of a day, the cycle by type of business and a plan to shorten it.'
+    es: 'Cuántos días hay que financiar cada venta. Días de cobro, de inventario y de pago, paso a paso; el valor de un día, el ciclo según el negocio y un plan para acortarlo.'
+  url: /assets/operational/3_Cash_Cycle_Technical_Note_EN_2026-12-19.pdf
+- id: of-3-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 32
+  format: xlsx
+  size_bytes: 23719
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Cash cycle', es: 'Ciclo de caja' }
+  page: { en: /operational#cash-cycle, es: /es/operational#cash-cycle }
+  title:
+    en: 'Example Excel file for technical note 3 - Cash cycle'
+    es: 'Excel de ejemplo de la nota técnica 3 - Ciclo de caja'
+  summary:
+    en: 'Annual and monthly cycle, both versions of days to pay and a simulator for a days plan.'
+    es: 'Ciclo anual y mensual, las dos versiones de días de pago y un simulador de plan de días.'
+  url: /assets/operational/3_Ciclo_de_Caja_Ejemplo.xlsx
+- id: of-3-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 32
+  format: xlsx
+  size_bytes: 23630
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Cash cycle', es: 'Ciclo de caja' }
+  page: { en: /operational#cash-cycle, es: /es/operational#cash-cycle }
+  title:
+    en: 'Example Excel file for technical note 3 - Cash cycle'
+    es: 'Excel de ejemplo de la nota técnica 3 - Ciclo de caja'
+  summary:
+    en: 'Annual and monthly cycle, both versions of days to pay and a simulator for a days plan.'
+    es: 'Ciclo anual y mensual, las dos versiones de días de pago y un simulador de plan de días.'
+  url: /assets/operational/3_Cash_Cycle_Example.xlsx
+- id: of-4-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 41
+  format: pdf
+  size_bytes: 1143924
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Short-term projections', es: 'Proyecciones de corto plazo' }
+  page: { en: /operational#projections, es: /es/operational#projections }
+  title:
+    en: 'Technical note 4 - Short-term projections'
+    es: 'Nota técnica 4 - Proyecciones de corto plazo'
+  summary:
+    en: 'The 13-week cash flow: see a shortfall before it happens. Direct method by week, receipts by customer and from future sales, payment calendar, minimum cash and credit line, rolling update and actual against forecast.'
+    es: 'La caja a 13 semanas: ver un faltante antes de que ocurra. Método directo por semana, cobros por cliente y de ventas futuras, calendario de pagos, caja mínima y línea de crédito, actualización rodante y real contra proyectado.'
+  url: /assets/operational/4_Proyeccion_de_Caja_13_Semanas_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-4-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 41
+  format: pdf
+  size_bytes: 1142844
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Short-term projections', es: 'Proyecciones de corto plazo' }
+  page: { en: /operational#projections, es: /es/operational#projections }
+  title:
+    en: 'Technical note 4 - Short-term projections'
+    es: 'Nota técnica 4 - Proyecciones de corto plazo'
+  summary:
+    en: 'The 13-week cash flow: see a shortfall before it happens. Direct method by week, receipts by customer and from future sales, payment calendar, minimum cash and credit line, rolling update and actual against forecast.'
+    es: 'La caja a 13 semanas: ver un faltante antes de que ocurra. Método directo por semana, cobros por cliente y de ventas futuras, calendario de pagos, caja mínima y línea de crédito, actualización rodante y real contra proyectado.'
+  url: /assets/operational/4_13_Week_Cash_Flow_Technical_Note_EN_2026-12-19.pdf
+- id: of-4-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 42
+  format: xlsx
+  size_bytes: 31511
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Short-term projections', es: 'Proyecciones de corto plazo' }
+  page: { en: /operational#projections, es: /es/operational#projections }
+  title:
+    en: 'Example Excel file for technical note 4 - Short-term projections'
+    es: 'Excel de ejemplo de la nota técnica 4 - Proyecciones de corto plazo'
+  summary:
+    en: 'Invoices by customer, collection pattern, payments, automatic credit line and the weekly close.'
+    es: 'Facturas por cliente, patrón de cobro, pagos, línea de crédito automática y el cierre semanal.'
+  url: /assets/operational/4_Proyeccion_de_Caja_13_Semanas_Ejemplo.xlsx
+- id: of-4-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 42
+  format: xlsx
+  size_bytes: 31327
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Short-term projections', es: 'Proyecciones de corto plazo' }
+  page: { en: /operational#projections, es: /es/operational#projections }
+  title:
+    en: 'Example Excel file for technical note 4 - Short-term projections'
+    es: 'Excel de ejemplo de la nota técnica 4 - Proyecciones de corto plazo'
+  summary:
+    en: 'Invoices by customer, collection pattern, payments, automatic credit line and the weekly close.'
+    es: 'Facturas por cliente, patrón de cobro, pagos, línea de crédito automática y el cierre semanal.'
+  url: /assets/operational/4_13_Week_Cash_Flow_Example.xlsx
+- id: of-5-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 51
+  format: pdf
+  size_bytes: 1283256
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Margins and costs', es: 'Márgenes y costos' }
+  page: { en: /operational#margins, es: /es/operational#margins }
+  title:
+    en: 'Technical note 5 - Margins and costs'
+    es: 'Nota técnica 5 - Márgenes y costos'
+  summary:
+    en: 'What part of each peso sold stays in the company, and why it changes. The margin ladder, the EBITDA bridge by price, volume and costs, fixed and variable costs, break-even, replacement cost and sensitivity.'
+    es: 'Qué parte de cada peso vendido queda en la empresa, y por qué cambia. La escalera de márgenes, el puente del EBITDA por precio, volumen y costos, costos fijos y variables, equilibrio, costo de reposición y sensibilidad.'
+  url: /assets/operational/5_Margenes_y_Costos_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-5-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 51
+  format: pdf
+  size_bytes: 1279031
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Margins and costs', es: 'Márgenes y costos' }
+  page: { en: /operational#margins, es: /es/operational#margins }
+  title:
+    en: 'Technical note 5 - Margins and costs'
+    es: 'Nota técnica 5 - Márgenes y costos'
+  summary:
+    en: 'What part of each peso sold stays in the company, and why it changes. The margin ladder, the EBITDA bridge by price, volume and costs, fixed and variable costs, break-even, replacement cost and sensitivity.'
+    es: 'Qué parte de cada peso vendido queda en la empresa, y por qué cambia. La escalera de márgenes, el puente del EBITDA por precio, volumen y costos, costos fijos y variables, equilibrio, costo de reposición y sensibilidad.'
+  url: /assets/operational/5_Margins_and_Costs_Technical_Note_EN_2026-12-19.pdf
+- id: of-5-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 52
+  format: xlsx
+  size_bytes: 21456
+  access: free
+  language: es
+  area: operational
+  label: { en: 'Margins and costs', es: 'Márgenes y costos' }
+  page: { en: /operational#margins, es: /es/operational#margins }
+  title:
+    en: 'Example Excel file for technical note 5 - Margins and costs'
+    es: 'Excel de ejemplo de la nota técnica 5 - Márgenes y costos'
+  summary:
+    en: 'Margins, EBITDA bridge with a reconciliation check, break-even, replacement margin and sensitivity.'
+    es: 'Márgenes, puente del EBITDA con control de cierre, equilibrio, margen de reposición y sensibilidad.'
+  url: /assets/operational/5_Margenes_y_Costos_Ejemplo.xlsx
+- id: of-5-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 52
+  format: xlsx
+  size_bytes: 21331
+  access: free
+  language: en
+  area: operational
+  label: { en: 'Margins and costs', es: 'Márgenes y costos' }
+  page: { en: /operational#margins, es: /es/operational#margins }
+  title:
+    en: 'Example Excel file for technical note 5 - Margins and costs'
+    es: 'Excel de ejemplo de la nota técnica 5 - Márgenes y costos'
+  summary:
+    en: 'Margins, EBITDA bridge with a reconciliation check, break-even, replacement margin and sensitivity.'
+    es: 'Márgenes, puente del EBITDA con control de cierre, equilibrio, margen de reposición y sensibilidad.'
+  url: /assets/operational/5_Margins_and_Costs_Example.xlsx
+- id: of-6-note-es
+  type: technical_note
+  date: '2026-12-19'
+  order: 61
+  format: pdf
+  size_bytes: 1227609
+  access: free
+  language: es
+  area: operational
+  label: { en: 'KPI dashboards', es: 'Dashboards de KPIs' }
+  page: { en: /operational#kpi, es: /es/operational#kpi }
+  title:
+    en: 'Technical note 6 - KPI dashboards'
+    es: 'Nota técnica 6 - Dashboards de KPIs'
+  summary:
+    en: 'The indicators that matter, on a single page, updated with each closing. Twelve indicators with formula, owner, target and alert; the indicator tree, the traffic light, the closing calendar and real versus nominal figures.'
+    es: 'Los indicadores que importan, en una sola página, actualizada con cada cierre. Doce indicadores con fórmula, responsable, meta y alerta; el árbol de indicadores, el semáforo, el calendario de cierre y cifras reales contra nominales.'
+  url: /assets/operational/6_Tablero_de_KPIs_Nota_Tecnica_ES_2026-12-19.pdf
+- id: of-6-note-en
+  type: technical_note
+  date: '2026-12-19'
+  order: 61
+  format: pdf
+  size_bytes: 1224102
+  access: free
+  language: en
+  area: operational
+  label: { en: 'KPI dashboards', es: 'Dashboards de KPIs' }
+  page: { en: /operational#kpi, es: /es/operational#kpi }
+  title:
+    en: 'Technical note 6 - KPI dashboards'
+    es: 'Nota técnica 6 - Dashboards de KPIs'
+  summary:
+    en: 'The indicators that matter, on a single page, updated with each closing. Twelve indicators with formula, owner, target and alert; the indicator tree, the traffic light, the closing calendar and real versus nominal figures.'
+    es: 'Los indicadores que importan, en una sola página, actualizada con cada cierre. Doce indicadores con fórmula, responsable, meta y alerta; el árbol de indicadores, el semáforo, el calendario de cierre y cifras reales contra nominales.'
+  url: /assets/operational/6_KPI_Dashboard_Technical_Note_EN_2026-12-19.pdf
+- id: of-6-excel-es
+  type: tool
+  date: '2026-12-19'
+  order: 62
+  format: xlsx
+  size_bytes: 29211
+  access: free
+  language: es
+  area: operational
+  label: { en: 'KPI dashboards', es: 'Dashboards de KPIs' }
+  page: { en: /operational#kpi, es: /es/operational#kpi }
+  title:
+    en: 'Example Excel file for technical note 6 - KPI dashboards'
+    es: 'Excel de ejemplo de la nota técnica 6 - Dashboards de KPIs'
+  summary:
+    en: 'Catalogue, monthly and annual data, automatic traffic light and dashboard charts.'
+    es: 'Catálogo, datos mensuales y anuales, semáforo automático y gráficos del tablero.'
+  url: /assets/operational/6_Tablero_de_KPIs_Ejemplo.xlsx
+- id: of-6-excel-en
+  type: tool
+  date: '2026-12-19'
+  order: 62
+  format: xlsx
+  size_bytes: 29131
+  access: free
+  language: en
+  area: operational
+  label: { en: 'KPI dashboards', es: 'Dashboards de KPIs' }
+  page: { en: /operational#kpi, es: /es/operational#kpi }
+  title:
+    en: 'Example Excel file for technical note 6 - KPI dashboards'
+    es: 'Excel de ejemplo de la nota técnica 6 - Dashboards de KPIs'
+  summary:
+    en: 'Catalogue, monthly and annual data, automatic traffic light and dashboard charts.'
+    es: 'Catálogo, datos mensuales y anuales, semáforo automático y gráficos del tablero.'
+  url: /assets/operational/6_KPI_Dashboard_Example.xlsx

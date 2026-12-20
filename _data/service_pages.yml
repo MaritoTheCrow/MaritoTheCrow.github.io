@@ -46,12 +46,14 @@ operational:
       - { id: kpi, title: "KPI dashboards", text: "The indicators that matter for the business on one dashboard, updated with each closing." }
     example_eyebrow: "See an example"
     example_title: "Operational Finance reviews"
-    example_text: "We publish this analysis for three listed companies: Agrometal, Aluar and Grupo Financiero Galicia. Each review has more than 30 indicators, one per page, and is free to download."
+    example_text: "We publish this analysis for three listed companies: Agrometal, Aluar and Grupo Financiero Galicia. Each review has more than 30 indicators, one per page, and is free to download. There are also six technical notes with example Excel files, one for each topic above."
     example_btn: "See the reports"
     example_path: /operational#reports
     reports_area: operational
     reports_title: "Operational Finance reports and tools"
     reports_text: "Free downloads, newest first. Valuation reports are in Valuations & Capital Markets."
+    tools_title: "Technical notes and example Excel files"
+    tools_text: "One technical note and one Excel file with live formulas for each topic on this page. Free to download; the Spanish page has them in Spanish."
     cta_title: "Want to look at your own company?"
     cta_text: "Write to us and we will tell you which information is needed to start."
     cta_btn: "Contact us"
@@ -69,12 +71,14 @@ operational:
       - { id: kpi, title: "Dashboards de KPIs", text: "Los indicadores que importan para el negocio en un solo tablero, actualizado con cada cierre." }
     example_eyebrow: "Mirá un ejemplo"
     example_title: "Informes de finanzas operativas"
-    example_text: "Publicamos este análisis para tres empresas que cotizan en bolsa: Agrometal, Aluar y Grupo Financiero Galicia. Cada informe tiene más de 30 indicadores, uno por página, y se descarga gratis (en inglés)."
+    example_text: "Publicamos este análisis para tres empresas que cotizan en bolsa: Agrometal, Aluar y Grupo Financiero Galicia. Cada informe tiene más de 30 indicadores, uno por página, y se descarga gratis (en inglés). También hay seis notas técnicas con Excels de ejemplo, una por cada tema de arriba."
     example_btn: "Ver los informes"
     example_path: /es/operational#reports
     reports_area: operational
     reports_title: "Informes y herramientas de Finanzas Operativas"
     reports_text: "Descargas gratis, de la más nueva a la más vieja. Los informes de valuación están en Valuaciones y Mercados de Capitales."
+    tools_title: "Notas técnicas y Excels de ejemplo"
+    tools_text: "Una nota técnica y un Excel con fórmulas a la vista para cada tema de esta página. Se descargan gratis; la página en inglés los tiene en inglés."
     cta_title: "¿Querés mirar tu propia empresa?"
     cta_text: "Escribinos y te decimos qué información hace falta para empezar."
     cta_btn: "Contactanos"

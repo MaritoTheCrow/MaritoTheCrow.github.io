@@ -76,6 +76,7 @@ en:
     note: "Technical note"
     technical_note: "Technical note"
     industry: "Industry research"
+    tool: "Excel tool"
   access:
     free: "Free"
     contact: "On request"
@@ -201,6 +202,7 @@ es:
     note: "Nota técnica"
     technical_note: "Nota técnica"
     industry: "Análisis sectorial"
+    tool: "Herramienta Excel"
   access:
     free: "Gratis"
     contact: "A pedido"
