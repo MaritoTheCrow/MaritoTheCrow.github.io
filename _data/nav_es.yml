@@ -55,6 +55,10 @@
   dropdown:
     - title: Todos los informes
       path: /es/documents
+    - title: Mercado de Capitales
+      path: "/es/documents#capital-markets"
+    - title: Finanzas Operativas
+      path: "/es/documents#operational-finance"
     - title: Análisis Merval
       path: /es/valuations/merval/
 

@@ -1,6 +1,7 @@
 {%- include merval/setup.html -%}
-{%- assign latest = pub_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
-{%- comment -%} Pick 4: the newest report of each company first, then the next newest ones. {%- endcomment -%}
+{%- comment -%} Two views of 4 cards, newest first: a new report enters on the left and the oldest one drops off on the right. {%- endcomment -%}
+{%- assign latest = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational'" | sort: 'date' | reverse -%}
+{%- comment -%} Capital Markets: the newest report of each company first, then the next newest ones. {%- endcomment -%}
 {%- assign seen = '' -%}{%- assign picked = '' -%}{%- assign shown = 0 -%}
 {%- for r in latest -%}
   {%- unless seen contains r.ticker or shown == 4 -%}
@@ -13,23 +14,25 @@
     {%- assign picked = picked | append: key -%}{%- assign shown = shown | plus: 1 -%}
   {%- endunless -%}
 {%- endfor -%}
-<section class="home-section home-section--latest" id="latest-reports" aria-labelledby="latest-heading">
+{%- assign op_reviews = pub_reports | where: 'area', 'operational' -%}
+{%- assign op_latest = site.data.operational_tools | where: 'language', lang | where: 'format', 'pdf' | concat: site.data.sector_reports | concat: op_reviews | where: 'access', 'free' | sort: 'date' | reverse -%}
+<section class="home-section home-section--latest" id="latest-reports" aria-labelledby="latest-heading" data-switch="capital-markets">
   <div class="home-section__shell">
     <h2 class="home-block__title" id="latest-heading">{{ L.hub.latest }}</h2>
-    <div class="latest-grid">
+    <div class="switch-pills" role="group" aria-label="{{ L.hub.latest }}">
+      <button class="switch-pill" type="button" data-target="capital-markets">{{ t.area_capital }}</button>
+      <button class="switch-pill" type="button" data-target="operational-finance">{{ t.area_operational }}</button>
+    </div>
+    <div class="latest-grid" data-panel="capital-markets">
       {%- for r in latest %}
       {%- assign key = '|' | append: r.id | append: '|' -%}
-      {%- if picked contains key %}
-      {%- assign rtitle = r.title[lang] | default: r.title.en -%}
-      {%- assign rsum = r.summary[lang] | default: r.summary.en -%}
-      {%- assign date_in = r.date -%}{%- include merval/date.html %}
-      <article class="mv-card latest-card">
-        <p class="latest-card__meta"><span class="latest-card__ticker">{{ r.ticker }}</span> · <time datetime="{{ r.date }}">{{ date_out }}</time></p>
-        <h3 class="latest-card__title"><a href="{{ lp | append: '/valuations/merval/' | append: r.ticker | downcase | append: '/' | relative_url }}">{{ rtitle }}</a></h3>
-        <p class="latest-card__sum">{{ rsum }}</p>
-        <p class="latest-card__cta"><a class="btn btn--sm btn--primary" href="{{ r.url | relative_url }}" download>{{ L.access.download }} {{ r.format | upcase }}<span class="visually-hidden"> — {{ rtitle }}</span></a></p>
-      </article>
-      {%- endif %}
+      {%- if picked contains key %}{% include latest-card.html %}{% endif %}
+      {%- endfor %}
+    </div>
+    <div class="latest-grid" data-panel="operational-finance">
+      {%- assign shown = 0 -%}
+      {%- for r in op_latest %}
+      {%- if shown < 4 %}{% include latest-card.html %}{%- assign shown = shown | plus: 1 -%}{% endif %}
       {%- endfor %}
     </div>
     <p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/documents' | relative_url }}">{{ t.latest_all }}</a></p>

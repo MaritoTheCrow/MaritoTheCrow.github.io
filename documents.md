@@ -2,11 +2,11 @@
 layout: default
 title: MCB Advisor | Documents & Reports
 description: "Reports, valuation models and downloads from MCB Advisor on capital markets and corporate finance."
-scripts: [reports]
+scripts: [reports, switch]
 ---
 
 # Reports
-Free PDF downloads, newest first. Excel models and data files are in Merval Analysis, on request or for subscribers.
+Free downloads. Choose an area or browse the full list; the small button shows the language of each file.
 
 {% include documents-list.html %}
 

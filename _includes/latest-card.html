@@ -1,0 +1,13 @@
+{%- comment -%} In: r, L, lp, lang. One card of the "Latest reports" row. {%- endcomment -%}
+{%- assign rtitle = r.title[lang] | default: r.title.en -%}
+{%- assign rsum = r.summary[lang] | default: r.summary.en -%}
+{%- if r.page -%}{%- assign rlabel = r.label[lang] | default: r.label.en -%}{%- assign rpage = r.page[lang] | default: r.page.en -%}
+{%- else -%}{%- assign rlabel = r.ticker -%}{%- assign rpage = lp | append: '/valuations/merval/' | append: r.ticker | append: '/' | downcase -%}{%- endif -%}
+{%- assign date_in = r.date -%}{%- include merval/date.html %}
+<article class="mv-card latest-card">
+  <p class="latest-card__meta"><span class="latest-card__ticker">{{ rlabel }}</span> · <time datetime="{{ r.date }}">{{ date_out }}</time></p>
+  <h3 class="latest-card__title"><a href="{{ rpage | relative_url }}">{{ rtitle }}</a></h3>
+  <p class="latest-card__sum">{{ rsum }}</p>
+  <p class="latest-card__langs lang-badges">{% include lang-badges.html %}</p>
+  <p class="latest-card__cta"><a class="btn btn--sm btn--primary" href="{{ r.url | relative_url }}" download>{{ L.access.download }} {{ r.format | upcase }}<span class="visually-hidden"> — {{ rtitle }}</span></a></p>
+</article>

@@ -1,0 +1,11 @@
+{%- comment -%} In: r. Small language buttons: which languages the file comes in; each one downloads that version. {%- endcomment -%}
+{%- assign alt = nil -%}
+{%- assign alt_key = r.id | append: '|' -%}
+{%- if r.language == 'es' -%}{%- assign alt_id = alt_key | replace: '-es|', '-en' -%}{%- else -%}{%- assign alt_id = alt_key | replace: '-en|', '-es' -%}{%- endif -%}
+{%- assign alt = site.data.operational_tools | where: 'id', alt_id | first -%}
+{%- if r.language == 'both' -%}<span class="badge badge--lang">English</span> <span class="badge badge--lang">Español</span>
+{%- else -%}
+{%- if r.language == 'es' -%}{%- assign lname = 'Español' -%}{%- assign aname = 'English' -%}{%- else -%}{%- assign lname = 'English' -%}{%- assign aname = 'Español' -%}{%- endif -%}
+{%- if r.url and r.access == 'free' -%}<a class="badge badge--lang badge--link" href="{{ r.url | relative_url }}" download>{{ lname }}</a>{%- else -%}<span class="badge badge--lang">{{ lname }}</span>{%- endif -%}
+{%- if alt and alt.url %} <a class="badge badge--lang badge--link" href="{{ alt.url | relative_url }}" download>{{ aname }}</a>{%- endif -%}
+{%- endif -%}

@@ -4,7 +4,7 @@
     <thead>
       <tr>
         <th scope="col">{{ L.table.date }}</th>
-        {%- if show_ticker %}<th scope="col">{{ L.table.ticker }}</th>{% endif %}
+        {%- if show_ticker %}<th scope="col">{{ col_label | default: L.table.ticker }}</th>{% endif %}
         <th scope="col">{{ L.table.type }}</th>
         <th scope="col">{{ L.table.title }}</th>
         <th scope="col">{{ L.table.format }}</th>

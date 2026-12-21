@@ -1,6 +1,28 @@
 {%- include merval/setup.html -%}
 {%- include merval/icons.html -%}
-{%- assign rows = pub_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- if lang == 'es' -%}{%- assign t = site.data.es -%}{%- else -%}{%- assign t = site.data.en -%}{%- endif -%}
 {%- assign show_ticker = true -%}
+<div class="mv" data-switch="all" data-switch-hash>
+<div class="switch-pills switch-pills--left" role="group" aria-label="{{ t.area_choose }}">
+<button class="switch-pill" type="button" data-target="all">{{ t.area_all }}</button>
+<button class="switch-pill" type="button" data-target="capital-markets">{{ t.area_capital }}</button>
+<button class="switch-pill" type="button" data-target="operational-finance">{{ t.area_operational }}</button>
+</div>
+<section id="capital-markets" data-panel="capital-markets" aria-labelledby="docs-cm">
+<h2 class="mv-h2" id="docs-cm">{{ t.area_capital }}</h2>
+<p>{{ t.docs_capital }}</p>
+{%- assign rows = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational'" | sort: 'date' | reverse -%}
 {% include merval/report-table.html %}
 <p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/valuations/merval/' | relative_url }}">{{ L.hub.heading }}</a></p>
+</section>
+<section id="operational-finance" data-panel="operational-finance" aria-labelledby="docs-of">
+<h2 class="mv-h2" id="docs-of">{{ t.area_operational }}</h2>
+<p>{{ t.docs_operational }}</p>
+{%- assign col_label = t.docs_topic -%}
+{%- assign rows = pub_reports | where: 'area', 'operational' | concat: site.data.sector_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
+{% include merval/report-table.html %}
+<h3 class="mv-h2">{{ t.docs_tools }}</h3>
+{%- assign rows = site.data.operational_tools | where: 'language', lang | where: 'access', 'free' | sort: 'order' -%}
+{% include merval/report-table.html %}
+</section>
+</div>

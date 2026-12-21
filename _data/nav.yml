@@ -55,6 +55,10 @@
   dropdown:
     - title: All reports
       path: /documents
+    - title: Capital Markets
+      path: "/documents#capital-markets"
+    - title: Operational Finance
+      path: "/documents#operational-finance"
     - title: Merval Analysis
       path: /valuations/merval/
 

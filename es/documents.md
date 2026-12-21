@@ -3,11 +3,11 @@ layout: default
 title: MCB Advisor | Documentos e Informes
 description: "Informes, modelos de valuación y descargas de MCB Advisor sobre mercado de capitales y Finanzas Corporativas."
 lang: es
-scripts: [reports]
+scripts: [reports, switch]
 ---
 
 # Informes
-PDF de descarga gratuita, del más nuevo al más viejo. Los modelos en Excel y los archivos de datos están en Análisis Merval, a pedido o para suscriptores.
+Descargas gratuitas. Elegí un área o mirá la lista completa; el botón chiquito indica el idioma de cada archivo.
 
 {% include documents-list.html %}
 
