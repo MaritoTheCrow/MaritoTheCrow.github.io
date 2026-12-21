@@ -173,6 +173,7 @@ industry:
     sectors:
       - { title: "Yerba mate", path: /industry-research/yerba-mate/, text: "Record harvest, low green-leaf price, and exports and consumption slowly rebalancing the market." }
       - { title: "Forestry and wood", path: /industry-research/forestry-wood/, text: "A record forest and exports concentrated in pulp: what official data shows and what is still missing." }
+      - { title: "Tea", path: /industry-research/tea/, text: "Less planted area, lower export prices and growers paid less in real terms." }
     note: "Reports are in Spanish for now."
     cta_title: "Want an industry analyzed?"
     cta_text: "Tell us which sector of Misiones matters to your business."
@@ -186,6 +187,7 @@ industry:
     sectors:
       - { title: "Yerba mate", path: /es/industry-research/yerba-mate/, text: "Cosecha récord, hoja verde barata, y exportación y consumo que de a poco equilibran el mercado." }
       - { title: "Forestoindustria", path: /es/industry-research/forestoindustria/, text: "Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver." }
+      - { title: "Té", path: /es/industry-research/te/, text: "Menos hectáreas, precios de exportación más bajos y un productor que cobra menos." }
     note: ""
     cta_title: "¿Querés que analicemos una industria?"
     cta_text: "Contanos qué sector de Misiones le importa a tu negocio."

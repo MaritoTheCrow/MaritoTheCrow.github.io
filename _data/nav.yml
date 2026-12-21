@@ -49,6 +49,8 @@
       path: /industry-research/yerba-mate/
     - title: Forestry & Wood (Misiones)
       path: /industry-research/forestry-wood/
+    - title: Tea (Misiones)
+      path: /industry-research/tea/
 
 - title: Reports
   path: /documents

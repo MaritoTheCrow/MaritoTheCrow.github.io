@@ -49,6 +49,8 @@
       path: /es/industry-research/yerba-mate/
     - title: Forestoindustria (Misiones)
       path: /es/industry-research/forestoindustria/
+    - title: Té (Misiones)
+      path: /es/industry-research/te/
 
 - title: Informes
   path: /es/documents

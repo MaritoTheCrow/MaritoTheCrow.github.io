@@ -34,3 +34,20 @@
     en: 'A record forest and exports concentrated in pulp: what official data shows and what is still missing. In Spanish.'
     es: 'Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver.'
   url: /assets/sector/2026-12-18_forestoindustria_analisis-sectorial_es.pdf
+- id: sector-tea-2026-12-19
+  type: industry
+  date: '2026-12-19'
+  format: pdf
+  size_bytes: 1658617
+  access: free
+  language: es
+  area: operational
+  label: { en: "Tea", es: "Té" }
+  page: { en: /industry-research/tea/, es: /es/industry-research/te/ }
+  title:
+    en: 'Tea industry in Misiones - Sector analysis'
+    es: 'Industria tealera en Misiones - Análisis sectorial'
+  summary:
+    en: 'Less planted area, lower export prices and growers paid less in real terms. In Spanish.'
+    es: 'Menos hectáreas, precios de exportación más bajos y un productor que cobra menos.'
+  url: /assets/sector/2026-12-19_industria-tealera_analisis-sectorial_es.pdf
