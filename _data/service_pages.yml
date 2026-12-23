@@ -175,6 +175,7 @@ industry:
       - { title: "Forestry and wood", path: /industry-research/forestry-wood/, text: "A record forest and exports concentrated in pulp: what official data shows and what is still missing." }
       - { title: "Tea", path: /industry-research/tea/, text: "Less planted area, lower export prices and growers paid less in real terms." }
       - { title: "Strategy for Misiones", path: /industry-research/misiones-strategy/, text: "Rivers, borders, ports and public employment: where the province stands and nine action plans." }
+      - { title: "Tax burden in Misiones", path: /industry-research/misiones-tax-burden/, text: "Taxes, fees and regulations in 20 activities, compared with Corrientes, Paraguay and Brazil." }
     note: "Reports are in Spanish for now."
     cta_title: "Want an industry analyzed?"
     cta_text: "Tell us which sector of Misiones matters to your business."
@@ -190,6 +191,7 @@ industry:
       - { title: "Forestoindustria", path: /es/industry-research/forestoindustria/, text: "Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver." }
       - { title: "Té", path: /es/industry-research/te/, text: "Menos hectáreas, precios de exportación más bajos y un productor que cobra menos." }
       - { title: "Estrategia para Misiones", path: /es/industry-research/estrategia-misiones/, text: "Ríos, frontera, puertos y empleo público: dónde está la provincia y nueve planes de acción." }
+      - { title: "Presión impositiva en Misiones", path: /es/industry-research/presion-impositiva-misiones/, text: "Impuestos, tasas y regulaciones en 20 actividades, comparadas con Corrientes, Paraguay y Brasil." }
     note: ""
     cta_title: "¿Querés que analicemos una industria?"
     cta_text: "Contanos qué sector de Misiones le importa a tu negocio."

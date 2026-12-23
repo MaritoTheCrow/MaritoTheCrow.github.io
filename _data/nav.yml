@@ -53,6 +53,8 @@
       path: /industry-research/tea/
     - title: Strategy for Misiones
       path: /industry-research/misiones-strategy/
+    - title: Tax burden in Misiones
+      path: /industry-research/misiones-tax-burden/
 
 - title: Reports
   path: /documents

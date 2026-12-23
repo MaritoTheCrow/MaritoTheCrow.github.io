@@ -1,7 +1,7 @@
 ---
 layout: default
 title: MCB Advisor | Análisis Sectorial
-description: "Análisis sectorial basado en datos: yerba mate, forestoindustria, té y estrategia para Misiones."
+description: "Análisis sectorial basado en datos: yerba mate, forestoindustria, té, estrategia y presión impositiva en Misiones."
 lang: es
 permalink: /es/industry-research/
 ---
