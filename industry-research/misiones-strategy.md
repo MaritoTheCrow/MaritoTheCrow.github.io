@@ -25,7 +25,7 @@ alt_url: /es/industry-research/estrategia-misiones/
 <li>In Posadas, public jobs are 52.0% of registered employees (INDEC, Q2 2026).</li>
 <li>Registered private employment is almost the same as in 2014. Since 2023, 11,071 jobs were lost (Labor Secretariat, OEDE).</li>
 <li>Of the 28 river points, only Posadas has a verified cargo authorization. Posadas, Eldorado and Santa Ana have the most potential.</li>
-<li>The 6% to 42% savings range is our own calculation and depends on the freight rates used. The Minister of Deregulation estimates 38%.</li>
+<li>The 6% to 42% savings range is our own calculation and depends on the freight rates used. The Minister of Deregulation estimates 38%, including the rail concession.</li>
 <li>The province spent 5.7% of its budget on works and equipment in 2025, down from 26% in 2015 (Ministry of Economy).</li>
 <li>It proposes nine plans with 45 actions, each with an owner, a cost or impact, a deadline and an indicator.</li>
 </ul>

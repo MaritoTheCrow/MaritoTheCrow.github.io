@@ -26,7 +26,7 @@ alt_url: /industry-research/misiones-strategy/
 <li>En Posadas el empleo público es 52,0% de los asalariados registrados (INDEC, 2do trimestre de 2026).</li>
 <li>El empleo privado registrado es casi igual al de 2014. Desde 2023 se perdieron 11.071 puestos (Secretaría de Trabajo, OEDE).</li>
 <li>De los 28 lugares de río, solo Posadas tiene habilitación de carga verificada. Los de más potencial son Posadas, Eldorado y Santa Ana.</li>
-<li>El ahorro de 6% a 42% es un cálculo propio y depende de las tarifas que se usen. El ministro de Desregulación estima 38%.</li>
+<li>El ahorro de 6% a 42% es un cálculo propio y depende de las tarifas que se usen. El ministro de Desregulación estima 38%, sumando la concesión del tren.</li>
 <li>La provincia destinó a obras y equipos 5,7% del gasto en 2025, contra 26% en 2015 (Ministerio de Economía).</li>
 <li>Propone nueve planes con 45 acciones, cada una con responsable, costo o impacto, plazo e indicador.</li>
 </ul>
