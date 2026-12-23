@@ -51,6 +51,8 @@
       path: /industry-research/forestry-wood/
     - title: Tea (Misiones)
       path: /industry-research/tea/
+    - title: Strategy for Misiones
+      path: /industry-research/misiones-strategy/
 
 - title: Reports
   path: /documents

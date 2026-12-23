@@ -51,3 +51,20 @@
     en: 'Less planted area, lower export prices and growers paid less in real terms. In Spanish.'
     es: 'Menos hectáreas, precios de exportación más bajos y un productor que cobra menos.'
   url: /assets/sector/2026-12-19_industria-tealera_analisis-sectorial_es.pdf
+- id: sector-misiones-strategy-2026-12-23
+  type: industry
+  date: '2026-12-23'
+  format: pdf
+  size_bytes: 3373406
+  access: free
+  language: es
+  area: operational
+  label: { en: "Misiones", es: "Misiones" }
+  page: { en: /industry-research/misiones-strategy/, es: /es/industry-research/estrategia-misiones/ }
+  title:
+    en: 'Strategy for Misiones - Strategic report'
+    es: 'Estrategia para Misiones - Informe estratégico'
+  summary:
+    en: 'Rivers, borders, ports and public employment: where the province stands and nine action plans. In Spanish.'
+    es: 'Ríos, frontera, puertos y empleo público: dónde está la provincia y nueve planes de acción.'
+  url: /assets/sector/2026-12-23_estrategia-misiones_informe-estrategico_es.pdf

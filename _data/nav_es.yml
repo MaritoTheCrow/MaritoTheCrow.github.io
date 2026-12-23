@@ -51,6 +51,8 @@
       path: /es/industry-research/forestoindustria/
     - title: Té (Misiones)
       path: /es/industry-research/te/
+    - title: Estrategia para Misiones
+      path: /es/industry-research/estrategia-misiones/
 
 - title: Informes
   path: /es/documents
