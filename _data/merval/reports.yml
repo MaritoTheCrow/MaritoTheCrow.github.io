@@ -92,6 +92,23 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/AGRO/2026-12-19_AGRO_technical_note_en.pdf
+- id: loma-2026-12-22-technical-note-buyback-pdf
+  ticker: LOMA
+  type: technical_note
+  date: '2026-12-22'
+  format: pdf
+  size_bytes: 381716
+  access: free
+  language: en
+  title:
+    en: 'Loma Negra - Technical Note: Share buyback: who gains and who pays?'
+    es: 'Loma Negra - Nota técnica: Recompra de acciones: ¿quién gana y quién paga?'
+  summary:
+    en: 'Loma Negra has paid about ARS 3.061 per share, twice our ARS 1.525 target: by our estimate, value moves from the holders who stay to those who sell. The target falls to ARS 1.518 with the purchases to 18 December and to ARS 1.450 with the full US$ 50m plan.'
+    es: 'Loma Negra pagó unos ARS 3.061 por acción, el doble de nuestro objetivo de ARS 1.525: según nuestra estimación, el valor pasa de los que se quedan a los que venden. El objetivo baja a ARS 1.518 con lo comprado hasta el 18 de diciembre y a ARS 1.450 con el plan completo de US$ 50 millones. Informe en inglés.'
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/LOMA/2026-12-22_LOMA_technical_note_buyback_en.pdf
 - id: loma-2026-12-19-update-pdf
   ticker: LOMA
   type: update
