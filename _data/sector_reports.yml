@@ -85,3 +85,71 @@
     en: 'Taxes, fees and regulations in 20 activities, and how they compare with Corrientes, Paraguay and Brazil. In Spanish.'
     es: 'Impuestos, tasas y regulaciones en 20 actividades, y la comparación con Corrientes, Paraguay y Brasil.'
   url: /assets/sector/2026-12-23_presion-impositiva-misiones_informe-panoramico_es.pdf
+- id: sector-real-estate-2026-12-23
+  type: industry
+  date: '2026-12-23'
+  format: pdf
+  size_bytes: 1693176
+  access: free
+  language: es
+  area: operational
+  label: { en: "Real estate", es: "Inmobiliaria" }
+  page: { en: /industry-research/real-estate/, es: /es/industry-research/inmobiliaria/ }
+  title:
+    en: 'Real estate in Misiones - Sector analysis'
+    es: 'Actividad inmobiliaria en Misiones - Análisis sectorial'
+  summary:
+    en: 'Rents beat inflation in a market with almost no mortgage credit and few title deeds. In Spanish.'
+    es: 'Los alquileres le ganaron a la inflación en un mercado casi sin crédito y con pocas escrituras.'
+  url: /assets/sector/2026-12-23_actividad-inmobiliaria_analisis-sectorial_es.pdf
+- id: sector-construction-2026-12-23
+  type: industry
+  date: '2026-12-23'
+  format: pdf
+  size_bytes: 1681196
+  access: free
+  language: es
+  area: operational
+  label: { en: "Construction", es: "Construcción" }
+  page: { en: /industry-research/construction/, es: /es/industry-research/construccion/ }
+  title:
+    en: 'Construction industry in Misiones - Sector analysis'
+    es: 'Industria de la construcción en Misiones - Análisis sectorial'
+  summary:
+    en: 'Half the registered jobs of 2023, and in 2026 still falling while the country has stabilised. In Spanish.'
+    es: 'La mitad de los puestos registrados que en 2023, y en 2026 todavía en baja mientras el país se estabilizó.'
+  url: /assets/sector/2026-12-23_construccion_analisis-sectorial_es.pdf
+- id: sector-tobacco-2026-12-23
+  type: industry
+  date: '2026-12-23'
+  format: pdf
+  size_bytes: 1773943
+  access: free
+  language: es
+  area: operational
+  label: { en: "Tobacco", es: "Tabaco" }
+  page: { en: /industry-research/tobacco/, es: /es/industry-research/tabaco/ }
+  title:
+    en: 'Tobacco industry in Misiones - Sector analysis'
+    es: 'Industria tabacalera en Misiones - Análisis sectorial'
+  summary:
+    en: 'The largest harvest in twenty years, with lower quality and a falling real price. In Spanish.'
+    es: 'La mayor cosecha en veinte años, con menos calidad y un precio real en baja.'
+  url: /assets/sector/2026-12-23_industria-tabacalera_analisis-sectorial_es.pdf
+- id: sector-citrus-2026-12-23
+  type: industry
+  date: '2026-12-23'
+  format: pdf
+  size_bytes: 1698445
+  access: free
+  language: es
+  area: operational
+  label: { en: "Citrus", es: "Cítricos" }
+  page: { en: /industry-research/citrus/, es: /es/industry-research/citricos/ }
+  title:
+    en: 'Citrus industry in Misiones - Sector analysis'
+    es: 'Industria citrícola en Misiones - Análisis sectorial'
+  summary:
+    en: 'Almost two of every three hectares lost since 2009, small farms and a province under quarantine. In Spanish.'
+    es: 'Casi dos de cada tres hectáreas menos desde 2009, chacras chicas y una provincia en cuarentena.'
+  url: /assets/sector/2026-12-23_industria-citricola_analisis-sectorial_es.pdf

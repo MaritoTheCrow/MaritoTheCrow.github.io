@@ -173,7 +173,11 @@ industry:
     sectors:
       - { title: "Yerba mate", path: /industry-research/yerba-mate/, text: "Record harvest, low green-leaf price, and exports and consumption slowly rebalancing the market." }
       - { title: "Forestry and wood", path: /industry-research/forestry-wood/, text: "A record forest and exports concentrated in pulp: what official data shows and what is still missing." }
+      - { title: "Real estate", path: /industry-research/real-estate/, text: "Rents beat inflation in a market with almost no mortgage credit and few title deeds." }
+      - { title: "Construction", path: /industry-research/construction/, text: "Half the registered jobs of 2023, and in 2026 still falling while the country has stabilised." }
+      - { title: "Tobacco", path: /industry-research/tobacco/, text: "The largest harvest in twenty years, with lower quality and a falling real price." }
       - { title: "Tea", path: /industry-research/tea/, text: "Less planted area, lower export prices and growers paid less in real terms." }
+      - { title: "Citrus", path: /industry-research/citrus/, text: "Almost two of every three hectares lost since 2009, small farms and a province under quarantine." }
       - { title: "Strategy for Misiones", path: /industry-research/misiones-strategy/, text: "Rivers, borders, ports and public employment: where the province stands and nine action plans." }
       - { title: "Tax burden in Misiones", path: /industry-research/misiones-tax-burden/, text: "Taxes, fees and regulations in 20 activities, compared with Corrientes, Paraguay and Brazil." }
     note: "Reports are in Spanish for now."
@@ -189,7 +193,11 @@ industry:
     sectors:
       - { title: "Yerba mate", path: /es/industry-research/yerba-mate/, text: "Cosecha récord, hoja verde barata, y exportación y consumo que de a poco equilibran el mercado." }
       - { title: "Forestoindustria", path: /es/industry-research/forestoindustria/, text: "Un bosque récord y una exportación concentrada en la pasta: lo que muestra el dato oficial y lo que falta ver." }
+      - { title: "Inmobiliaria", path: /es/industry-research/inmobiliaria/, text: "Los alquileres le ganaron a la inflación en un mercado casi sin crédito y con pocas escrituras." }
+      - { title: "Construcción", path: /es/industry-research/construccion/, text: "La mitad de los puestos registrados que en 2023, y en 2026 todavía en baja mientras el país se estabilizó." }
+      - { title: "Tabaco", path: /es/industry-research/tabaco/, text: "La mayor cosecha en veinte años, con menos calidad y un precio real en baja." }
       - { title: "Té", path: /es/industry-research/te/, text: "Menos hectáreas, precios de exportación más bajos y un productor que cobra menos." }
+      - { title: "Cítricos", path: /es/industry-research/citricos/, text: "Casi dos de cada tres hectáreas menos desde 2009, chacras chicas y una provincia en cuarentena." }
       - { title: "Estrategia para Misiones", path: /es/industry-research/estrategia-misiones/, text: "Ríos, frontera, puertos y empleo público: dónde está la provincia y nueve planes de acción." }
       - { title: "Presión impositiva en Misiones", path: /es/industry-research/presion-impositiva-misiones/, text: "Impuestos, tasas y regulaciones en 20 actividades, comparadas con Corrientes, Paraguay y Brasil." }
     note: ""

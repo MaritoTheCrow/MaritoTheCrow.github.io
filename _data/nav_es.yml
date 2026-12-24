@@ -49,8 +49,16 @@
       path: /es/industry-research/yerba-mate/
     - title: Forestoindustria (Misiones)
       path: /es/industry-research/forestoindustria/
+    - title: Inmobiliaria (Misiones)
+      path: /es/industry-research/inmobiliaria/
+    - title: Construcción (Misiones)
+      path: /es/industry-research/construccion/
+    - title: Tabaco (Misiones)
+      path: /es/industry-research/tabaco/
     - title: Té (Misiones)
       path: /es/industry-research/te/
+    - title: Cítricos (Misiones)
+      path: /es/industry-research/citricos/
     - title: Estrategia para Misiones
       path: /es/industry-research/estrategia-misiones/
     - title: Presión impositiva en Misiones

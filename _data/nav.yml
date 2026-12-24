@@ -49,8 +49,16 @@
       path: /industry-research/yerba-mate/
     - title: Forestry & Wood (Misiones)
       path: /industry-research/forestry-wood/
+    - title: Real estate (Misiones)
+      path: /industry-research/real-estate/
+    - title: Construction (Misiones)
+      path: /industry-research/construction/
+    - title: Tobacco (Misiones)
+      path: /industry-research/tobacco/
     - title: Tea (Misiones)
       path: /industry-research/tea/
+    - title: Citrus (Misiones)
+      path: /industry-research/citrus/
     - title: Strategy for Misiones
       path: /industry-research/misiones-strategy/
     - title: Tax burden in Misiones
