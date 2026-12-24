@@ -153,3 +153,20 @@
     en: 'Almost two of every three hectares lost since 2009, small farms and a province under quarantine. In Spanish.'
     es: 'Casi dos de cada tres hectáreas menos desde 2009, chacras chicas y una provincia en cuarentena.'
   url: /assets/sector/2026-12-23_industria-citricola_analisis-sectorial_es.pdf
+- id: sector-livestock-2026-12-24
+  type: industry
+  date: '2026-12-24'
+  format: pdf
+  size_bytes: 1794091
+  access: free
+  language: es
+  area: operational
+  label: { en: "Livestock", es: "Ganadería" }
+  page: { en: /industry-research/livestock/, es: /es/industry-research/ganaderia/ }
+  title:
+    en: 'Livestock industry in Misiones - Sector analysis'
+    es: 'Industria ganadera en Misiones - Análisis sectorial'
+  summary:
+    en: 'Misiones eats far more beef than it produces: a smaller herd and few calves per cow. In Spanish.'
+    es: 'Misiones come mucha más carne de la que produce: menos vacunos y pocos terneros por vaca.'
+  url: /assets/sector/2026-12-24_industria-ganadera_analisis-sectorial_es.pdf
