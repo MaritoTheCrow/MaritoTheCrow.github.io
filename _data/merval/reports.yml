@@ -417,3 +417,22 @@
     en: Financial statements data file, fiscal year 2019.
     es: Archivo de datos de los estados financieros, ejercicio 2019.
   currency: ARS
+- id: cepu-2026-12-24-technical-note-dividend-pdf
+  ticker: CEPU
+  type: technical_note
+  date: '2026-12-24'
+  format: pdf
+  size_bytes: 862581
+  access: free
+  language: en
+  title:
+    en: 'Central Puerto - Technical Note: A 10% dividend: does it change the value?'
+    es: 'Central Puerto - Nota técnica: Un dividendo del 10%: ¿cambia el valor?'
+  summary:
+    en: 'Central Puerto pays ARS 210,92 per share (9,6% of the price). The dividend moves value to the shareholder and does not create it. With country risk at its average since January 2024 (908 bp, WACC 13,9%), the target is ARS 1.676 ex dividend: Sell. Includes ten years of dividends, the market reaction to the last 10 announcements and a dividend discount model (ARS 1.232 ex dividend).'
+    es: 'Central Puerto paga ARS 210,92 por acción (9,6% del precio). El dividendo traslada valor al accionista, no lo crea. Con el riesgo país en su promedio desde enero de 2024 (908 pb, WACC 13,9%), el objetivo es ARS 1.676 ex dividendo: Venta. Incluye diez años de dividendos, la reacción del mercado a los últimos 10 anuncios y un modelo de descuento de dividendos (ARS 1.232 ex dividendo). Informe en inglés.'
+  rating: Sell
+  target_price: 1676.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/CEPU/2026-12-24_CEPU_technical_note_dividend_en.pdf
