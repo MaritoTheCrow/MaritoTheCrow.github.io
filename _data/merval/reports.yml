@@ -109,25 +109,25 @@
   currency: ARS
   batch: 2026-12
   url: /assets/reports/LOMA/2026-12-22_LOMA_technical_note_buyback_en.pdf
-- id: loma-2026-12-19-update-pdf
+- id: loma-2026-12-23-update-pdf
   ticker: LOMA
   type: update
-  date: '2026-12-19'
+  date: '2026-12-23'
   format: pdf
-  size_bytes: 2199534
+  size_bytes: 2795891
   access: free
   language: en
   title:
     en: 'Loma Negra - Company update: Dollar margins up, volumes still down: the price runs ahead'
     es: 'Loma Negra - Actualización: Mejores márgenes en dólares, volúmenes todavía en baja: el precio se adelanta'
   summary:
-    en: 'Sell, target ARS 1.525 (ARS 1.381 in October), 55% below the price. Country risk at its daily average since January 2024 (908 bp); WACC 16,9%, while the price implies 6,8%. Page 27 sets out every input of the WACC. In English.'
-    es: 'Venta, precio objetivo ARS 1.525 (ARS 1.381 en octubre), 55% por debajo del precio. Riesgo país en su promedio diario desde enero de 2024 (908 pb); WACC de 16,9%, mientras el precio implica 6,8%. La página 27 detalla cada dato del WACC. Informe en inglés.'
+    en: 'Sell, target ARS 1.523 (ARS 1.525 on 19 December), 56% below the close of 23 December (ARS 3.425). The shares bought back are deducted; WACC 16,9%. Page 14 tests whether the price anticipates a rebound of private construction: even then the target stays below the price. In English.'
+    es: 'Venta, precio objetivo ARS 1.523 (ARS 1.525 el 19 de diciembre), 56% por debajo del cierre del 23 de diciembre (ARS 3.425). Se descuentan las acciones recompradas; WACC de 16,9%. La página 14 prueba si el precio anticipa un repunte de la obra privada: aun así el objetivo queda debajo del precio. Informe en inglés.'
   rating: Sell
-  target_price: 1525.0
+  target_price: 1523.0
   currency: ARS
   batch: 2026-12
-  url: /assets/reports/LOMA/2026-12-19_LOMA_update_en.pdf
+  url: /assets/reports/LOMA/2026-12-23_LOMA_update_en.pdf
 - id: loma-2026-12-19-technical-note-pdf
   ticker: LOMA
   type: technical_note
