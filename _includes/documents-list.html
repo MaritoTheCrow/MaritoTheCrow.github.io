@@ -20,7 +20,7 @@
 <section id="capital-markets" data-panel="capital-markets" aria-labelledby="docs-cm">
 <h2 class="mv-h2" id="docs-cm">{{ t.area_capital }}</h2>
 <p>{{ t.docs_capital }}</p>
-{%- assign rows = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational' and r.area != 'ma'" | sort: 'date' | reverse -%}
+{%- assign rows = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational'" | where_exp: 'r', "r.area != 'ma'" | sort: 'date' | reverse -%}
 {% include merval/report-table.html %}
 <p class="latest-all"><a class="btn btn--outline" href="{{ lp | append: '/valuations/merval/' | relative_url }}">{{ L.hub.heading }}</a></p>
 </section>
