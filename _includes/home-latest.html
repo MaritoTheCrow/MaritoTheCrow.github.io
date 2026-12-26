@@ -15,13 +15,14 @@
   {%- endunless -%}
 {%- endfor -%}
 {%- assign op_reviews = pub_reports | where: 'area', 'operational' -%}
-{%- assign op_latest = site.data.operational_tools | where: 'language', lang | where: 'format', 'pdf' | concat: site.data.sector_reports | concat: op_reviews | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign op_latest = site.data.operational_tools | where: 'language', lang | where: 'format', 'pdf' | concat: op_reviews | where: 'access', 'free' | sort: 'date' | reverse -%}
 <section class="home-section home-section--latest" id="latest-reports" aria-labelledby="latest-heading" data-switch="capital-markets">
   <div class="home-section__shell">
     <h2 class="home-block__title" id="latest-heading">{{ L.hub.latest }}</h2>
     <div class="switch-pills" role="group" aria-label="{{ L.hub.latest }}">
       <button class="switch-pill" type="button" data-target="capital-markets">{{ t.area_capital }}</button>
       <button class="switch-pill" type="button" data-target="operational-finance">{{ t.area_operational }}</button>
+      <button class="switch-pill" type="button" data-target="industry-research">{{ t.area_industry }}</button>
     </div>
     <div class="latest-grid" data-panel="capital-markets">
       {%- for r in latest %}
@@ -32,6 +33,13 @@
     <div class="latest-grid" data-panel="operational-finance">
       {%- assign shown = 0 -%}
       {%- for r in op_latest %}
+      {%- if shown < 4 %}{% include latest-card.html %}{%- assign shown = shown | plus: 1 -%}{% endif %}
+      {%- endfor %}
+    </div>
+    {%- assign ir_latest = site.data.sector_reports | where: 'access', 'free' | sort: 'date' | reverse -%}
+    <div class="latest-grid" data-panel="industry-research">
+      {%- assign shown = 0 -%}
+      {%- for r in ir_latest %}
       {%- if shown < 4 %}{% include latest-card.html %}{%- assign shown = shown | plus: 1 -%}{% endif %}
       {%- endfor %}
     </div>

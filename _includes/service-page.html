@@ -31,7 +31,7 @@
 <h2 class="mv-h2" id="sp-reports">{{ P.reports_title }}</h2>
 <p>{{ P.reports_text }}</p>
 {%- assign op_sector = site.data.sector_reports | where: 'area', P.reports_area -%}
-{%- assign rows = pub_reports | where: 'area', P.reports_area | concat: op_sector | where: 'access', 'free' | sort: 'date' | reverse -%}
+{%- assign rows = pub_reports | where: 'area', P.reports_area | where: 'access', 'free' | sort: 'date' | reverse -%}
 {%- assign show_ticker = true -%}
 {% include merval/report-table.html %}
 {%- assign op_tools = site.data.operational_tools | where: 'area', P.reports_area | where: 'language', lang | where: 'access', 'free' | sort: 'order' -%}
