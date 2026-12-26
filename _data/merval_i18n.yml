@@ -77,6 +77,7 @@ en:
     technical_note: "Technical note"
     industry: "Industry research"
     tool: "Excel tool"
+    ma: "M&A report"
   access:
     free: "Free"
     contact: "On request"
@@ -203,6 +204,7 @@ es:
     technical_note: "Nota técnica"
     industry: "Análisis sectorial"
     tool: "Herramienta Excel"
+    ma: "Informe de M&A"
   access:
     free: "Gratis"
     contact: "A pedido"

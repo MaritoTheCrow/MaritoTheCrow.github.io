@@ -24,6 +24,33 @@
 <a class="btn btn--primary" href="{{ P.example_path | relative_url }}">{{ P.example_btn }}</a>
 </section>
 {%- endif %}
+{%- if P.deals_title %}
+{%- include merval/setup.html -%}
+{%- assign deals = pub_reports | where: 'area', 'ma' | where: 'deal_card', 'yes' | sort: 'date' | reverse -%}
+{%- if deals.size > 0 %}
+<section class="feature-block sp-example sp-deals" id="deals" aria-labelledby="sp-deals">
+<h2 id="sp-deals" class="feature-block__title">{{ P.deals_title }}</h2>
+<p class="feature-block__text">{{ P.deals_text }}</p>
+{%- for r in deals %}
+{%- assign rtitle = r.title[lang] | default: r.title.en -%}{%- assign rsum = r.summary[lang] | default: r.summary.en -%}
+{%- assign alt_key = r.id | append: '|' -%}{%- if r.language == 'es' -%}{%- assign alt_id = alt_key | replace: '-es|', '-en' -%}{%- else -%}{%- assign alt_id = alt_key | replace: '-en|', '-es' -%}{%- endif -%}
+{%- assign alt = site.data.report_alt | where: 'id', alt_id | first -%}
+{%- assign pdf = r.url -%}{%- if alt and alt.language == lang -%}{%- assign pdf = alt.url -%}{%- endif -%}
+{%- assign xfiles = pub_reports | where: 'deal', r.deal | where: 'format', 'xlsx' -%}{%- assign xr = xfiles | first -%}
+{%- assign xurl = xr.url -%}
+{%- if xr and xr.language != lang -%}{%- assign xkey = xr.id | append: '|' -%}{%- if xr.language == 'es' -%}{%- assign xalt_id = xkey | replace: '-es|', '-en' -%}{%- else -%}{%- assign xalt_id = xkey | replace: '-en|', '-es' -%}{%- endif -%}{%- assign xalt = site.data.report_alt | where: 'id', xalt_id | first -%}{%- if xalt -%}{%- assign xurl = xalt.url -%}{%- endif -%}{%- endif -%}
+{%- assign date_in = r.date -%}{%- include merval/date.html %}
+<article class="mv-card sp-deal">
+<p class="latest-card__meta"><span class="latest-card__ticker">M&amp;A</span> · <time datetime="{{ r.date }}">{{ date_out }}</time></p>
+<h3 class="sp-card__title">{{ rtitle }}</h3>
+<p class="sp-card__text">{{ rsum }}</p>
+{%- if r.language == 'es' -%}{%- assign pdf_es = r.url -%}{%- assign pdf_en = alt.url -%}{%- else -%}{%- assign pdf_en = r.url -%}{%- assign pdf_es = alt.url -%}{%- endif %}
+<p class="sp-deal__cta">{% if pdf_es %}<a class="btn btn--sm btn--primary" href="{{ pdf_es | relative_url }}" download>{{ P.deals_pdf_es }}</a>{% endif %}{% if pdf_en %} <a class="btn btn--sm btn--primary" href="{{ pdf_en | relative_url }}" download>{{ P.deals_pdf_en }}</a>{% endif %}{% if xurl %} <a class="btn btn--sm btn--outline" href="{{ xurl | relative_url }}" download>{{ P.deals_xlsx }}</a>{% endif %}</p>
+</article>
+{%- endfor %}
+</section>
+{%- endif %}
+{%- endif %}
 {%- if P.reports_area %}
 {%- include merval/setup.html -%}
 {%- include merval/icons.html -%}

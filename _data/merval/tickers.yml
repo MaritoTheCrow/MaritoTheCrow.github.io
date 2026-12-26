@@ -129,7 +129,7 @@
   description:
     en: "Electricity distributor for northern Buenos Aires and the AMBA region."
     es: "Distribuidora eléctrica del norte del Gran Buenos Aires y el AMBA."
-  status: coming_soon
+  status: covered
   verified: false
 
 - ticker: GGAL
@@ -181,7 +181,7 @@
   description:
     en: "Natural gas distributor in the city of Buenos Aires and its surroundings."
     es: "Distribuidora de gas natural de la Ciudad de Buenos Aires y alrededores."
-  status: coming_soon
+  status: covered
   verified: false
 
 - ticker: MIRG

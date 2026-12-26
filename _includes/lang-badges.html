@@ -2,7 +2,7 @@
 {%- assign alt = nil -%}
 {%- assign alt_key = r.id | append: '|' -%}
 {%- if r.language == 'es' -%}{%- assign alt_id = alt_key | replace: '-es|', '-en' -%}{%- else -%}{%- assign alt_id = alt_key | replace: '-en|', '-es' -%}{%- endif -%}
-{%- assign alt = site.data.operational_tools | where: 'id', alt_id | first -%}
+{%- assign alt = site.data.operational_tools | concat: site.data.report_alt | where: 'id', alt_id | first -%}
 {%- if r.language == 'both' -%}<span class="badge badge--lang">English</span> <span class="badge badge--lang">Español</span>
 {%- else -%}
 {%- if r.language == 'es' -%}{%- assign lname = 'Español' -%}{%- assign aname = 'English' -%}{%- else -%}{%- assign lname = 'English' -%}{%- assign aname = 'Español' -%}{%- endif -%}

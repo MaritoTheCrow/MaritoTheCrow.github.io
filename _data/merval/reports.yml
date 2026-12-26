@@ -3,6 +3,83 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: edn-2026-12-26-ma-en
+  ticker: EDN
+  type: ma
+  date: '2026-12-26'
+  format: pdf
+  size_bytes: 1406012
+  access: free
+  language: en
+  area: ma
+  deal: edn-metr-2026
+  deal_card: 'yes'
+  title:
+    en: 'Edenor buys MetroGAS: is it still worth USD 780 million?'
+    es: 'Edenor compra MetroGAS: ¿siguen valiendo USD 780 millones?'
+  summary:
+    en: 'At signing-day country risk (465 bp) the price worked; at the December 24 level (791 bp) the package is worth USD 659 million in our model. It works again near 511 bp. M&A report: not a recommendation.'
+    es: 'Con el riesgo país del día de la firma (465 pb) el precio cerraba; con el del 24 de diciembre (791 pb) el paquete vale USD 659 millones en nuestro modelo. Vuelve a cerrar cerca de 511 pb. Informe de M&A: no es una recomendación.'
+  currency: USD
+  batch: 2026-12
+  url: /assets/reports/EDN/2026-12-26_EDN-METR_ma_en.pdf
+- id: metr-2026-12-26-ma-en
+  ticker: METR
+  type: ma
+  date: '2026-12-26'
+  format: pdf
+  size_bytes: 1406012
+  access: free
+  language: en
+  area: ma
+  deal: edn-metr-2026
+  title:
+    en: 'Edenor buys MetroGAS: is it still worth USD 780 million?'
+    es: 'Edenor compra MetroGAS: ¿siguen valiendo USD 780 millones?'
+  summary:
+    en: 'At signing-day country risk (465 bp) the price worked; at the December 24 level (791 bp) the package is worth USD 659 million in our model. It works again near 511 bp. M&A report: not a recommendation.'
+    es: 'Con el riesgo país del día de la firma (465 pb) el precio cerraba; con el del 24 de diciembre (791 pb) el paquete vale USD 659 millones en nuestro modelo. Vuelve a cerrar cerca de 511 pb. Informe de M&A: no es una recomendación.'
+  currency: USD
+  batch: 2026-12
+  url: /assets/reports/EDN/2026-12-26_EDN-METR_ma_en.pdf
+- id: edn-2026-12-26-ma-xlsx-en
+  ticker: EDN
+  type: tool
+  date: '2026-12-26'
+  format: xlsx
+  size_bytes: 257526
+  access: free
+  language: en
+  area: ma
+  deal: edn-metr-2026
+  title:
+    en: 'Edenor buys MetroGAS: valuation model (Excel)'
+    es: 'Edenor compra MetroGAS: modelo de valuación (Excel)'
+  summary:
+    en: 'At signing-day country risk (465 bp) the price worked; at the December 24 level (791 bp) the package is worth USD 659 million in our model. It works again near 511 bp. M&A report: not a recommendation.'
+    es: 'Con el riesgo país del día de la firma (465 pb) el precio cerraba; con el del 24 de diciembre (791 pb) el paquete vale USD 659 millones en nuestro modelo. Vuelve a cerrar cerca de 511 pb. Informe de M&A: no es una recomendación.'
+  currency: USD
+  batch: 2026-12
+  url: /assets/reports/EDN/2026-12-26_EDN-METR_ma_model_en.xlsx
+- id: metr-2026-12-26-ma-xlsx-en
+  ticker: METR
+  type: tool
+  date: '2026-12-26'
+  format: xlsx
+  size_bytes: 257526
+  access: free
+  language: en
+  area: ma
+  deal: edn-metr-2026
+  title:
+    en: 'Edenor buys MetroGAS: valuation model (Excel)'
+    es: 'Edenor compra MetroGAS: modelo de valuación (Excel)'
+  summary:
+    en: 'At signing-day country risk (465 bp) the price worked; at the December 24 level (791 bp) the package is worth USD 659 million in our model. It works again near 511 bp. M&A report: not a recommendation.'
+    es: 'Con el riesgo país del día de la firma (465 pb) el precio cerraba; con el del 24 de diciembre (791 pb) el paquete vale USD 659 millones en nuestro modelo. Vuelve a cerrar cerca de 511 pb. Informe de M&A: no es una recomendación.'
+  currency: USD
+  batch: 2026-12
+  url: /assets/reports/EDN/2026-12-26_EDN-METR_ma_model_en.xlsx
 - id: ggal-2026-12-19-update-pdf
   ticker: GGAL
   type: update

@@ -139,6 +139,11 @@ ma:
     example_text: "Every deal starts with a value. See how we value companies, with the assumptions in plain sight."
     example_btn: "See valuations"
     example_path: /valuations/
+    deals_title: "M&A Deals"
+    deals_text: "Real deals, read with our numbers. Each report is free, in English and Spanish, with its Excel model."
+    deals_pdf_es: "PDF in Spanish"
+    deals_pdf_en: "PDF in English"
+    deals_xlsx: "Excel model"
     cta_title: "Evaluating a deal?"
     cta_text: "Tell us whether you are buying, selling or merging, and we will reply with the first steps."
     cta_btn: "Contact us"
@@ -159,6 +164,11 @@ ma:
     example_text: "Toda operación empieza por un valor. Mirá cómo valuamos empresas, con los supuestos a la vista."
     example_btn: "Ver valuaciones"
     example_path: /es/valuations/
+    deals_title: "M&A Deals"
+    deals_text: "Operaciones reales, leídas con nuestros números. Cada informe es gratis, en español y en inglés, con su modelo en Excel."
+    deals_pdf_es: "PDF en español"
+    deals_pdf_en: "PDF en inglés"
+    deals_xlsx: "Modelo en Excel"
     cta_title: "¿Estás evaluando una operación?"
     cta_text: "Contanos si comprás, vendés o te fusionás, y te respondemos con los primeros pasos."
     cta_btn: "Contactanos"

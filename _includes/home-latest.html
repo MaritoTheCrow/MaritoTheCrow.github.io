@@ -1,6 +1,6 @@
 {%- include merval/setup.html -%}
 {%- comment -%} Two views of 4 cards, newest first: a new report enters on the left and the oldest one drops off on the right. {%- endcomment -%}
-{%- assign latest = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational'" | sort: 'date' | reverse -%}
+{%- assign latest = pub_reports | where: 'access', 'free' | where_exp: 'r', "r.area != 'operational' and r.area != 'ma'" | sort: 'date' | reverse -%}
 {%- comment -%} Capital Markets: the newest report of each company first, then the next newest ones. {%- endcomment -%}
 {%- assign seen = '' -%}{%- assign picked = '' -%}{%- assign shown = 0 -%}
 {%- for r in latest -%}
