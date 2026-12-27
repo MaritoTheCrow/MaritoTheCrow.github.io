@@ -610,7 +610,7 @@
   description:
     en: "Sugar, paper, citrus and agribusiness conglomerate."
     es: "Conglomerado agroindustrial de azúcar, papel y cítricos."
-  status: coming_soon
+  status: covered
   verified: false
 
 - ticker: LONG
@@ -688,7 +688,7 @@
   description:
     en: "Citrus producer and exporter in northwest Argentina."
     es: "Productora y exportadora de cítricos del noroeste argentino."
-  status: coming_soon
+  status: covered
   verified: false
 
 - ticker: DYCA

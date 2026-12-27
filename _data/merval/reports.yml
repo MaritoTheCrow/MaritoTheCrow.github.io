@@ -3,6 +3,40 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: sami-2026-12-27-note-pdf
+  ticker: SAMI
+  area: operational
+  type: note
+  date: '2026-12-27'
+  format: pdf
+  size_bytes: 1460175
+  access: free
+  language: es
+  title:
+    en: 'San Miguel and Ledesma: Operational Finance review (in Spanish)'
+    es: 'San Miguel y Ledesma: finanzas operativas'
+  summary:
+    en: 'San Miguel lifted its EBITDA margin to 17.9% (6.2% in 2023) but net debt is 8.8x EBITDA; Ledesma fell to 3.0% (16.6% in 2024), net debt 7.5x. Last 12 months, from CNV filings. Report in Spanish.'
+    es: 'San Miguel subió su margen EBITDA a 17,9% (6,2% en 2023), con deuda neta de 8,8 veces el EBITDA; Ledesma bajó a 3,0% (16,6% en 2024), con deuda neta de 7,5 veces. Últimos 12 meses, con balances de la CNV.'
+  currency: ARS
+  url: /assets/reports/SAMI/2026-12-27_SAMI-LEDE_operational_es.pdf
+- id: lede-2026-12-27-note-pdf
+  ticker: LEDE
+  area: operational
+  type: note
+  date: '2026-12-27'
+  format: pdf
+  size_bytes: 1460175
+  access: free
+  language: es
+  title:
+    en: 'San Miguel and Ledesma: Operational Finance review (in Spanish)'
+    es: 'San Miguel y Ledesma: finanzas operativas'
+  summary:
+    en: 'San Miguel lifted its EBITDA margin to 17.9% (6.2% in 2023) but net debt is 8.8x EBITDA; Ledesma fell to 3.0% (16.6% in 2024), net debt 7.5x. Last 12 months, from CNV filings. Report in Spanish.'
+    es: 'San Miguel subió su margen EBITDA a 17,9% (6,2% en 2023), con deuda neta de 8,8 veces el EBITDA; Ledesma bajó a 3,0% (16,6% en 2024), con deuda neta de 7,5 veces. Últimos 12 meses, con balances de la CNV.'
+  currency: ARS
+  url: /assets/reports/SAMI/2026-12-27_SAMI-LEDE_operational_es.pdf
 - id: edn-2026-12-26-ma-en
   ticker: EDN
   type: ma
