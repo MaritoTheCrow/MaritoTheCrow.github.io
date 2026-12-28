@@ -3,6 +3,25 @@
 # size_bytes: file size in bytes.  language: en | es | both.
 # batch: release folder (YYYY-MM) the file came from.
 # pending: true marks an entry whose file has not been provided yet.
+- id: alua-2026-12-28-technical-note-dividend-pdf
+  ticker: ALUA
+  type: technical_note
+  date: '2026-12-28'
+  format: pdf
+  size_bytes: 811691
+  access: free
+  language: en
+  title:
+    en: 'Aluar - Technical Note: A small dividend from a large reserve'
+    es: 'Aluar - Nota técnica: Un dividendo chico de una reserva grande'
+  summary:
+    en: 'Aluar pays ARS 4,42 per share from 6-Jan-2027 (US$ 7,6m, 0,49% of the price), using 1,2% of its reserve for future dividends. With market data of 28-Dec the value is ARS 962, and ARS 957 ex dividend: Hold.'
+    es: 'Aluar paga ARS 4,42 por acción desde el 6-ene-2027 (US$ 7,6 millones, 0,49% del precio) y usa el 1,2% de su reserva para futuros dividendos. Con datos de mercado del 28-dic el valor es ARS 962, y ARS 957 ex dividendo: Mantener. Informe en inglés.'
+  rating: Hold
+  target_price: 957.0
+  currency: ARS
+  batch: 2026-12
+  url: /assets/reports/ALUA/2026-12-28_ALUA_technical_note_dividend_en.pdf
 - id: sami-2026-12-27-note-es
   ticker: SAMI
   area: operational
