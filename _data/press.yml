@@ -25,3 +25,21 @@
   date: '2026-12-24'
   image: https://www.fracran.com.ar/assets/2026/12/2026-12-24-empleo-privado-misiones-obra-escuelas.jpg
   topic: { en: "Misiones strategic report", es: "Informe estratégico de Misiones" }
+- url: https://economis.com.ar/el-mito-del-estado-gigante-y-la-verdadera-deuda-de-misiones-el-empleo-privado/
+  outlet: Economis
+  title: "El mito del Estado gigante y la verdadera deuda de Misiones: el empleo privado"
+  date: '2026-12-26'
+  image: https://economis.com.ar/wp-content/uploads/2025/09/Puerto-Posadas-contenedores-barcaza.jpg
+  topic: { en: "Misiones strategic report", es: "Informe estratégico de Misiones" }
+- url: https://www.fracran.com.ar/noticias/2026-12-29-san-vicente-tasas-comercio-minimos
+  outlet: Fracrán Noticias
+  title: "San Vicente baja la tasa al comercio y sube 36% el mínimo"
+  date: '2026-12-29'
+  image: https://www.fracran.com.ar/assets/2026/12/2026-12-29-san-vicente-tasas-comercio-minimos.jpg
+  topic: { en: "Tax burden in Misiones", es: "Presión impositiva en Misiones" }
+- url: https://www.primeraedicion.com.ar/nota/101171677/cae-la-cosecha-de-te-y-el-productor-cobra-la-mitad-que-en-2021/
+  outlet: Primera Edición
+  title: "Cae la cosecha de té y el productor cobra la mitad que en 2021"
+  date: '2026-12-23'
+  image: https://www.primeraedicion.com.ar/wp-content/uploads/2025/04/te.jpg
+  topic: { en: "Tea", es: "Té" }
